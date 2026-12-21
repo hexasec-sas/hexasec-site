@@ -446,3 +446,12 @@ body.v2{margin:0;font:400 17px/1.6 var(--body);color:var(--ink-2);background:#ff
 .page-hero+.sec{padding-top:48px}
 .wrap.prose{margin-left:auto;margin-right:auto;max-width:1200px}.wrap.prose>*{max-width:760px}
 @media(max-width:760px){.route__step em{align-self:flex-start}}
+/* GAP modal · botones y textos con el estilo v2 */
+#gapModal .btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border:1px solid transparent;border-radius:999px;font:700 15px/1 var(--body);cursor:pointer;color:#fff;background:var(--blue);box-shadow:0 12px 26px rgba(19,102,184,.25);transition:transform .16s,background .16s}
+#gapModal .btn:hover{transform:translateY(-1px);background:var(--blue-d)}
+#gapModal .btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+#gapModal .btn--ghost{color:var(--ink);background:#fff;border-color:#c9d8ea;box-shadow:none}
+#gapModal .btn--ghost:hover{background:var(--soft)}
+#gapModal .small{font-size:14px}#gapModal .muted{color:var(--muted-2)}
+#gapModal .gapCard{background:#fff;border:1px solid #e4e7ec;border-radius:18px;padding:1.5rem}
+@media(min-width:861px){.modal__body:has(> .gapPreview[hidden]){grid-template-columns:1fr}.modal__body:has(> .gapPreview[hidden]) .gapGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}

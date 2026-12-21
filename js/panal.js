@@ -29,6 +29,10 @@
   const HEX = 'M22 1 43 13v24L22 49 1 37V13z';
   const SVGNS = 'http://www.w3.org/2000/svg';
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const EN = (document.documentElement.lang || '').startsWith('en');
+  const T = EN
+    ? { role: 'draggable honeycomb', prev: 'Previous', next: 'Next', hint: 'Drag the honeycomb, tap a hexagon or use the arrows' }
+    : { role: 'panal desplazable', prev: 'Anterior', next: 'Siguiente', hint: 'Arrastra el panal, toca un hexágono o usa las flechas' };
 
   const el = (tag, cls, text) => {
     const n = document.createElement(tag);
@@ -86,7 +90,7 @@
     comb.style.height = height + 'px';
     comb.tabIndex = 0;
     comb.setAttribute('role', 'group');
-    comb.setAttribute('aria-roledescription', 'panal desplazable');
+    comb.setAttribute('aria-roledescription', T.role);
     comb.setAttribute('aria-label', root.dataset.label || 'Panal');
 
     const cells = items.map((it, i) => {
@@ -131,11 +135,11 @@
       const s = svg(18, 18, '0 0 24 24', { fill: 'none', stroke: 'currentColor', 'stroke-width': '2.2' }); s.append(path(d)); a.append(s);
       return a;
     };
-    const prev = mkArrow('Anterior', 'm15 6-6 6 6 6'), next = mkArrow('Siguiente', 'm9 6 6 6-6 6');
+    const prev = mkArrow(T.prev, 'm15 6-6 6 6 6'), next = mkArrow(T.next, 'm9 6 6 6-6 6');
     const pos = el('span', 'pnl__pos');
     const cta = el('a', 'btn2 btn2--sm ' + (dark ? 'btn2--cyan' : 'btn2--primary'));
     nav.append(prev, pos, next, cta);
-    const hint = el('span', 'pnl__hint', 'Arrastra el panal, toca un hexágono o usa las flechas');
+    const hint = el('span', 'pnl__hint', T.hint);
     cap.append(ck, ct, cd, cb, nav, hint);
     root.append(comb, cap);
 

@@ -2,10 +2,15 @@
 (() => {
   'use strict';
   const out = document.querySelector('[data-typed]');
-  const lines = [
+  let lines = [
     'Hola, soy HexaBot. Bienvenido a HexaSec.',
     'Somos expertos en ciberseguridad y auditoría interna en Colombia.',
     '¿Tienes alguna inquietud? Estoy aquí para responderte.'
+  ];
+  if ((document.documentElement.lang || '').startsWith('en')) lines = [
+    'Hi, I am HexaBot. Welcome to HexaSec.',
+    'We are cybersecurity and internal audit experts in Colombia.',
+    'Any questions? I am here to help.'
   ];
   if (out) {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
