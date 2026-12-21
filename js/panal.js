@@ -77,6 +77,11 @@
 
   function mount(root) {
     const items = JSON.parse(root.querySelector('script[type="application/json"]').textContent);
+    if (window.HXNew === false) items.forEach((it) => {
+      // Después de la fecha de «Nuevo» (js/promo.js) se quita la etiqueta de las fichas
+      if (it.k) it.k = it.k.replace(/\s·\s(NUEVO|NEW)$/, '');
+      if (it.sk === 'NUEVO' || it.sk === 'NEW') it.sk = 'ISO';
+    });
     const dark = root.dataset.theme === 'dark';
     const side = root.dataset.layout === 'side';
     const cell = Number(root.dataset.cell || 130);
