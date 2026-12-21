@@ -84,6 +84,12 @@ function openModal() {
   document.documentElement.style.overflow = 'hidden';
 }
 
+/* Shared name used by the v2 honeycomb and buttons (same as the Spanish script). */
+function openGapModal() {
+  if (typeof window.__closeMobileNav === 'function') window.__closeMobileNav();
+  openModal();
+}
+
 function closeModal() {
   if (!gapModal) return;
   gapModal.classList.remove('is-open');
