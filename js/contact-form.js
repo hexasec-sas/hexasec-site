@@ -11,12 +11,16 @@
   const text = {
     sending: en ? 'Sending…' : 'Enviando…',
     success: en ? 'Your request has been sent successfully. Reference: ' : 'Tu solicitud se ha enviado correctamente. Referencia: ',
-    failure: en ? 'We could not confirm submission. Your information remains in the form. Please try again in a few moments.' : 'No pudimos confirmar el envío. Tus datos siguen en el formulario. Intenta nuevamente en unos momentos.'
+    failure: en ? 'We could not confirm submission. Your information remains in the form. Please try again in a few moments.' : 'No pudimos confirmar el envío. Tus datos siguen en el formulario. Intenta nuevamente en unos momentos.',
+    verify: en ? 'Please wait for the security check to finish and send again, or email us at admin@hexasecsas.com.' : 'Espera a que termine la verificación de seguridad y vuelve a enviar, o escríbenos a admin@hexasecsas.com.'
   };
+  const captcha = form.querySelector('.cf-turnstile');
+  const resetCaptcha = () => { try { if (captcha && window.turnstile) window.turnstile.reset(captcha); } catch (_) {} };
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (pending || !form.reportValidity()) return;
     if (String(new FormData(form).get('_gotcha') || '').trim()) return;
+    if (captcha && !String(new FormData(form).get('cf-turnstile-response') || '').trim()) { status.textContent = text.verify; return; }
     const reference = form.querySelector('[name="request_id"]');
     if (!reference.value) reference.value = `HX-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
     pending = true;
@@ -45,6 +49,7 @@
       button.disabled = false;
       button.textContent = originalLabel;
       form.removeAttribute('aria-busy');
+      resetCaptcha();
     }
   });
 })();

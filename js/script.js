@@ -561,12 +561,12 @@ function createContactReference() {
   const form = document.querySelector('#contactForm');
   if (!form) return;
   const params = new URLSearchParams(window.location.search);
-  const services = {iso27001: 'Preparación ISO/IEC 27001', auditoria: 'Auditoría de ciberseguridad', vulnerabilidades: 'Análisis de vulnerabilidades'};
+  const services = {iso27001: 'Auditoría interna ISO/IEC 27001', auditoria: 'Auditoría de ciberseguridad', vulnerabilidades: 'Análisis de vulnerabilidades', iso42001: 'ISO/IEC 42001 · Inteligencia artificial', iso9001: 'ISO 9001 · Gestión de calidad'};
   const selected = services[params.get('servicio')];
   const field = form.querySelector('[name="service"]');
   if (selected && field) field.value = selected;
   const origin = params.get('origen');
-  const allowed = ['consultoria-iso-27001', 'auditoria-ciberseguridad', 'analisis-vulnerabilidades', 'cobertura'];
+  const allowed = ['consultoria-iso-27001', 'auditoria-ciberseguridad', 'analisis-vulnerabilidades', 'cobertura', 'auditoria-iso-42001', 'auditoria-iso-9001'];
   const landing = form.querySelector('[name="landing_page"]');
   if (landing && allowed.includes(origin)) landing.value = '/' + origin + '/';
 })();

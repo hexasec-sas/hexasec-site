@@ -1,198 +1,118 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="GAP Assessment (sample) – Measure your cybersecurity maturity against ISO/IEC 27001 in minutes." name="description"/>
-<meta content="#050b18" name="theme-color"/>
-<title>GAP Assessment | HexaSec S.A.S</title>
-<meta content="
-          default-src 'self';
-          img-src 'self' data: https:;
-          style-src 'self';
-          script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com 'unsafe-inline';
-          connect-src 'self' https://chat.hexasecsas.com https://formspree.io https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com;
-          base-uri 'self';
-          form-action 'self' https://formspree.io;
-          frame-src https://chat.hexasecsas.com;
-          frame-ancestors 'none';
-        " http-equiv="Content-Security-Policy"/>
-<!-- subir dos niveles -->
-<link href="../../css/styles.css?v=gap-results1" rel="stylesheet"/>
-<link href="../../img/favicon.png" rel="icon" type="image/png"/>
-<link href="https://hexasecsas.com/en/gap/" rel="canonical"/>
-<link href="https://hexasecsas.com/en/gap/" hreflang="en" rel="alternate"/>
-<link href="https://hexasecsas.com/gap/" hreflang="es" rel="alternate"/>
-<!-- Google tag -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-FD72ZCPBQR"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-FD72ZCPBQR');
-  </script>
-<meta content="strict-origin-when-cross-origin" name="referrer"/><link rel="canonical" href="https://hexasecsas.com/en/gap/index.html"/>
-<link rel="alternate" hreflang="es" href="https://hexasecsas.com/gap/index.html"/>
-<link rel="alternate" hreflang="en" href="https://hexasecsas.com/en/gap/index.html"/>
-<link rel="alternate" hreflang="x-default" href="https://hexasecsas.com/gap/index.html"/>
-<link rel="stylesheet" href="/css/gap-page.css?v=20260929"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free cybersecurity GAP assessment | HexaSec</title>
+<meta name="description" content="Free GAP assessment: evaluate 12 key ISO/IEC 27001:2022 controls and get a 0–100 score, a radar chart and your main gaps in under 5 minutes.">
+<link rel="canonical" href="https://hexasecsas.com/en/gap/">
+<link rel="alternate" hreflang="es" href="https://hexasecsas.com/gap/">
+<link rel="alternate" hreflang="en" href="https://hexasecsas.com/en/gap/">
+<link rel="alternate" hreflang="x-default" href="https://hexasecsas.com/gap/">
+<meta name="theme-color" content="#0a192d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FD72ZCPBQR"></script>
+<script src="/js/ga.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/v2.css?v=1">
+<link rel="stylesheet" href="/css/v2-pages.css?v=1">
 </head>
-<body>
-<a class="skip-link" href="#content">Skip to content</a>
-<header class="header">
-<div class="container header__inner">
-<a aria-label="HexaSec S.A.S" class="brand" href="../index.html">
-<img alt="HexaSec Logo" class="brand__logo" height="44" src="../../img/H.png" width="44"/>
-<div class="brand__text">
-<div class="brand__name">HexaSec S.A.S</div>
-<div class="brand__tag">Cybersecurity • Audit • ISO/IEC 27001</div>
-</div>
-</a>
-<div class="header__right">
-<!-- Language -->
-<div class="lang-switch">
-<a href="../../gap/index.html">ES</a>
-<span>·</span>
-<a class="active" href="./index.html">EN</a>
-</div>
-<button aria-controls="mobileNav" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn" type="button">
-<span></span>
-</button>
-<nav aria-label="Main navigation" class="nav">
-<a href="#what">What is it?</a>
-<a href="#evaluate">What it evaluates</a>
-<a href="#how">How it works</a>
-<a href="#start" id="openGapFromNav">Start GAP</a>
-<a class="btn btn--small nav__contacto btn--motion" href="#contact">Contact</a>
-</nav>
+<body class="v2">
+<a class="skip-link" href="#contenido">Skip to content</a>
+<header class="hdr header">
+<div class="hdr__in">
+<a class="hdr__logo" href="/en/" aria-label="HexaSec, home"><img src="/img/hexasec-logo-horizontal-navy.png" alt="HexaSec" width="123" height="40"></a>
+<nav class="hdr__nav" aria-label="Main navigation"><a href="/en/#servicios">Services</a><a href="/en/#iso">ISO standards</a><a href="#diagnostico" id="openGapFromNav">GAP assessment</a><a href="/en/blog/">Blog</a><a href="/en/#contacto">Contact</a></nav>
+<div class="hdr__right">
+<span class="lang" aria-label="Language"><a href="/gap/" hreflang="es">ES</a> | <a href="/en/" aria-current="page">EN</a></span>
+<a class="btn2 btn2--dark btn2--sm hdr__cta" href="/en/#contacto">Request an assessment</a>
+<button class="menu-btn2" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="#0a192d" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
-<nav aria-label="Mobile navigation" class="nav--mobile" hidden="" id="mobileNav">
-<a href="#what">What is it?</a>
-<a href="#evaluate">What it evaluates</a>
-<a href="#how">How it works</a>
-<a href="#start" id="openGapFromNavMobile">Start GAP</a>
-<a class="btn btn--motion" href="#contact">Contact</a>
-</nav>
+<nav class="mnav" id="mobileNav" aria-label="Mobile menu" hidden><a href="/en/#servicios">Services</a><a href="/en/#iso">ISO standards</a><a href="#diagnostico" id="openGapFromNavMobile">GAP assessment</a><a href="/en/blog/">Blog</a><a href="/en/#contacto">Contact</a></nav>
 </header>
-<main class="gap-page" id="content">
-<section class="hero hero--motion"><span aria-hidden="true" class="hero__orb hero__orb--cyan"></span><span aria-hidden="true" class="hero__orb hero__orb--violet"></span>
-<div class="container hero__grid">
-<div class="hero__content">
-<p class="pill" data-hero-item="1">ISO/IEC 27001 • Free sample • Instant result</p>
-<h1 data-hero-item="2">Cybersecurity GAP Assessment.</h1>
-<p class="lead" data-hero-item="3">
-        In <strong>2–3 minutes</strong>, identify your real cybersecurity maturity level
-        aligned with <strong>ISO/IEC 27001:2022</strong>.
-      </p>
-<div class="hero__actions" data-hero-item="4">
-<button class="btn btn--motion" id="openGapModalBtn">Start assessment (sample)</button>
-<a class="btn btn--ghost btn--motion" href="#how">How it works</a>
+<main id="contenido">
+<section class="sd-hero"><div class="container"><span class="norm-badge"><b>GAP</b> ISO/IEC 27001:2022 · Free · Instant result</span><h1>Cybersecurity maturity GAP assessment.</h1><p class="sd-intro">In under 5 minutes, find out where you stand against good practice and ISO/IEC 27001:2022. Get a 0–100 score, a radar chart by control and your main gaps.</p><div class="sd-actions"><a class="btn" href="#diagnostico" id="openGapModalBtn">Start free assessment →</a><a class="sd-secondary" href="#como-funciona">See how it works <span aria-hidden="true">↓</span></a></div><ul class="sd-benefits"><li>No sign-up · nothing to install</li><li>Visual radar result</li><li>Prioritized gaps to decide fast</li></ul><div class="sd-grid" style="margin-top:12px;max-width:760px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div class="sd-card" style="padding:18px 20px;gap:4px"><span style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#667085">Time</span><strong style="font-family:var(--display);font-size:20px;color:var(--ink)">Under 5 min</strong></div><div class="sd-card" style="padding:18px 20px;gap:4px"><span style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#667085">Output</span><strong style="font-family:var(--display);font-size:20px;color:var(--ink)">Score + radar</strong></div><div class="sd-card" style="padding:18px 20px;gap:4px"><span style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#667085">Focus</span><strong style="font-family:var(--display);font-size:20px;color:var(--ink)">Risk & compliance</strong></div></div></div></section>
+<section class="sd-section"><div class="container sd-split"><div><p class="sd-eyebrow">THE CONCEPT</p><h2>What is a GAP assessment?</h2><p class="sd-body">A GAP assessment identifies the difference between what your organization <strong>should have</strong> according to good practice and ISO/IEC 27001, and what it <strong>actually has</strong> today.</p></div><div class="sd-grid" style="margin-top:0"><article class="sd-card"><h3>Clarity</h3><p>Shows where you are strong and where you are exposed.</p><ul style="margin:6px 0 0;padding-left:18px;color:var(--muted)"><li>0–100 maturity</li><li>Most critical gaps</li><li>Plain business language</li></ul></article><article class="sd-card"><h3>Priority</h3><p>Focuses effort on what reduces risk the most.</p><ul style="margin:6px 0 0;padding-left:18px;color:var(--muted)"><li>Access, backups and vulnerabilities</li><li>Quick wins</li><li>Phased improvement path</li></ul></article></div></div></section>
+<section class="sd-section sd-soft"><div class="container"><p class="sd-eyebrow">WHAT IT ASSESSES</p><h2>12 controls across four areas</h2><p class="sd-body sd-max">Key controls aligned with ISO/IEC 27001:2022, with a practical approach for micro, small, medium and large companies.</p><div class="sd-grid"><article class="sd-card"><span class="sd-number" aria-hidden="true">01</span><h3>Governance</h3><ul style="margin:0;padding-left:18px;color:var(--muted)"><li>Security policies</li><li>Roles and responsibilities</li><li>Asset inventory</li></ul></article><article class="sd-card"><span class="sd-number" aria-hidden="true">02</span><h3>Access</h3><ul style="margin:0;padding-left:18px;color:var(--muted)"><li>Role-based access control</li><li>MFA and authentication</li><li>Cloud security (if applicable)</li></ul></article><article class="sd-card"><span class="sd-number" aria-hidden="true">03</span><h3>Resilience</h3><ul style="margin:0;padding-left:18px;color:var(--muted)"><li>ICT continuity (RTO/RPO)</li><li>3-2-1 backups and testing</li><li>Staff awareness</li></ul></article><article class="sd-card"><span class="sd-number" aria-hidden="true">04</span><h3>Protection</h3><ul style="margin:0;padding-left:18px;color:var(--muted)"><li>Anti-malware / EDR</li><li>Vulnerability management</li><li>Secure configuration</li></ul></article></div></div></section>
+<section class="sd-section" id="como-funciona"><div class="container sd-split"><div><p class="sd-eyebrow">FROM YOUR ANSWERS TO AN ACTION PLAN</p><h2>How does it work?</h2><p class="sd-body">Four steps to know where to start.</p><p class="sd-body" style="margin-top:16px;font-size:15px">Preliminary assessment based on your answers. It does not replace an audit.</p></div><ol class="sd-process"><li><span class="sd-step" aria-hidden="true">01</span><div><h3>You answer</h3><p>Choose the maturity level of 12 security controls.</p></div></li><li><span class="sd-step" aria-hidden="true">02</span><div><h3>We calculate</h3><p>Get a maturity score and your main gaps.</p></div></li><li><span class="sd-step" aria-hidden="true">03</span><div><h3>You visualize</h3><p>Explore your results on a radar chart by control.</p></div></li><li><span class="sd-step" aria-hidden="true">04</span><div><h3>You decide</h3><p>Prioritize actions and request support if you need it.</p></div></li></ol></div></section>
+<section class="sec" id="diagnostico"><div class="wrap"><div class="gapband dots">
+<div class="gapband__top">
+<div class="gapband__copy"><span class="livepill"><i></i>Free GAP assessment</span>
+<h2>How protected is your company? <span>Find out in 5 minutes.</span></h2>
+<p style="margin:0;font-size:18px">Assess 12 key security controls on a maturity scale and get an instant result, with the gaps to address first.</p>
+<div class="gsteps"><div><b>1</b><span><strong>Answer</strong><small>12 questions</small></span></div><div><b>2</b><span><strong>Get your score</strong><small>From 0 to 100</small></span></div><div><b>3</b><span><strong>Prioritize</strong><small>Your main gaps</small></span></div></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px"><a class="btn2 btn2--cyan btn2--lg" href="#diagnostico" id="openGapModalBtn2">Start free assessment →</a><span style="font-size:14px;color:#AFC0D6">No sign-up required · Instant result</span></div>
 </div>
-<ul class="checks" data-hero-item="5">
-<li>No registration required</li>
-<li>Radar chart visualization</li>
-<li>Prioritized gaps</li>
-</ul>
+<div class="gapband__preview" aria-hidden="true">
+<div class="qcard"><div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#667085"><span>Question 12 of 12</span><span>Backups</span></div><div style="height:6px;border-radius:3px;background:#21B8D0"></div><strong style="font-size:15px;color:#0A192D">3-2-1 backups, encrypted, restricted access, and restore testing?</strong><div class="qcard__opts"><span>0%</span><span>20%</span><span>40%</span><span class="on">60%</span><span>80%</span><span>100%</span></div></div>
+<div class="rcard"><svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Sample radar chart with the 12 assessed controls"><polygon points="110.0,88.0 121.0,90.9 129.1,99.0 132.0,110.0 129.1,121.0 121.0,129.1 110.0,132.0 99.0,129.1 90.9,121.0 88.0,110.0 90.9,99.0 99.0,90.9" fill="none" stroke="rgba(255,255,255,.12)"/><polygon points="110.0,66.0 132.0,71.9 148.1,88.0 154.0,110.0 148.1,132.0 132.0,148.1 110.0,154.0 88.0,148.1 71.9,132.0 66.0,110.0 71.9,88.0 88.0,71.9" fill="none" stroke="rgba(255,255,255,.12)"/><polygon points="110.0,44.0 143.0,52.8 167.2,77.0 176.0,110.0 167.2,143.0 143.0,167.2 110.0,176.0 77.0,167.2 52.8,143.0 44.0,110.0 52.8,77.0 77.0,52.8" fill="none" stroke="rgba(255,255,255,.12)"/><polygon points="110.0,22.0 154.0,33.8 186.2,66.0 198.0,110.0 186.2,154.0 154.0,186.2 110.0,198.0 66.0,186.2 33.8,154.0 22.0,110.0 33.8,66.0 66.0,33.8" fill="none" stroke="rgba(255,255,255,.12)"/><line x1="110" y1="110" x2="110.0" y2="22.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="154.0" y2="33.8" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="186.2" y2="66.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="198.0" y2="110.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="186.2" y2="154.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="154.0" y2="186.2" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="110.0" y2="198.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="66.0" y2="186.2" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="33.8" y2="154.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="22.0" y2="110.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="33.8" y2="66.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="66.0" y2="33.8" stroke="rgba(255,255,255,.10)"/><polygon points="110.0,39.6 136.4,64.3 140.5,92.4 162.8,110.0 171.0,145.2 127.6,140.5 110.0,127.6 83.6,155.7 49.0,145.2 74.8,110.0 64.3,83.6 83.6,64.3" fill="rgba(33,212,232,.22)" stroke="#21D4E8" stroke-width="2"/><circle cx="110.0" cy="39.6" r="3" fill="#21D4E8"/><circle cx="136.4" cy="64.3" r="3" fill="#21D4E8"/><circle cx="140.5" cy="92.4" r="3" fill="#FDBA74"/><circle cx="162.8" cy="110.0" r="3" fill="#21D4E8"/><circle cx="171.0" cy="145.2" r="3" fill="#21D4E8"/><circle cx="127.6" cy="140.5" r="3" fill="#FDBA74"/><circle cx="110.0" cy="127.6" r="3" fill="#FDBA74"/><circle cx="83.6" cy="155.7" r="3" fill="#21D4E8"/><circle cx="49.0" cy="145.2" r="3" fill="#21D4E8"/><circle cx="74.8" cy="110.0" r="3" fill="#FDBA74"/><circle cx="64.3" cy="83.6" r="3" fill="#21D4E8"/><circle cx="83.6" cy="64.3" r="3" fill="#21D4E8"/></svg><div style="display:flex;flex-direction:column;gap:8px;line-height:1.3;min-width:140px"><span style="font-size:12px;font-weight:600;letter-spacing:.06em;color:#AFC0D6">SAMPLE RESULT</span><span style="font-family:var(--display);font-size:40px;font-weight:700;color:#fff">57<span style="font-size:16px;color:#AFC0D6"> / 100</span></span><span style="font-size:13px;color:#FDBA74">● ICT continuity</span><span style="font-size:13px;color:#FDBA74">● Asset inventory</span><span style="font-size:13px;color:#FDBA74">● Cloud security</span></div></div>
+</div></div>
+<div class="gapband__ctrl"><div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FE7F1">THE 12 CONTROLS WE ASSESS</span><strong style="font-family:var(--display);font-size:26px;color:#fff">Explore what the assessment covers</strong></div>
+<div data-panal data-theme="dark" data-layout="side" data-cell="116" data-height="440" data-label="Honeycomb with the 12 GAP assessment controls"><script type="application/json">[{"ic": "gauge", "k": "GAP ASSESSMENT", "sk": "GAP", "t": "12 controls", "d": "Key controls from Annex A of ISO/IEC 27001:2022. For each one, choose your maturity level from 0% to 100%.", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "file", "k": "CONTROL A.5.1", "sk": "A.5.1", "t": "Information security policies", "st": "Policies", "d": "Do you have approved and communicated policies (at minimum: access, backups, incidents, acceptable use)?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "user", "k": "CONTROL A.5.2", "sk": "A.5.2", "t": "Roles & responsibilities", "st": "Roles", "d": "Are security, IT, asset owners, and approvals clearly assigned?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "box", "k": "CONTROL A.5.9", "sk": "A.5.9", "t": "Asset inventory", "st": "Assets", "d": "Is there an up-to-date asset inventory (devices, apps, data) with assigned owners?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "key", "k": "CONTROL A.5.15", "sk": "A.5.15", "t": "Access control", "st": "Access", "d": "Role-based access, least privilege, periodic review, and revocation upon exit?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "lock", "k": "CONTROL A.5.17", "sk": "A.5.17", "t": "Authentication", "st": "Authentication", "d": "MFA/password policy/credential management and control of shared accounts?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "cloud", "k": "CONTROL A.5.23", "sk": "A.5.23", "t": "Cloud security", "st": "Cloud", "d": "If you use cloud: permissions, configurations, logging, and security reviews defined?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "refresh", "k": "CONTROL A.5.30", "sk": "A.5.30", "t": "ICT continuity", "st": "Continuity", "d": "RTO/RPO, continuity plan, and contingency tests (at least annually)?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "people", "k": "CONTROL A.6.3", "sk": "A.6.3", "t": "Awareness training", "st": "Awareness", "d": "Regular training (phishing, data, best practices) with evidence/records?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "bug", "k": "CONTROL A.8.7", "sk": "A.8.7", "t": "Anti-malware", "st": "Anti-malware", "d": "Up-to-date anti-malware/EDR and execution/download policies?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "search", "k": "CONTROL A.8.8", "sk": "A.8.8", "t": "Vulnerability management", "st": "Vulnerabilities", "d": "Periodic scanning, prioritization, and remediation with defined timelines?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "settings", "k": "CONTROL A.8.9", "sk": "A.8.9", "t": "Secure configuration", "st": "Configuration", "d": "Baseline/hardening and change control for systems and network?", "l": "Start assessment", "href": "#diagnostico", "gap": true}, {"ic": "server", "k": "CONTROL A.8.13", "sk": "A.8.13", "t": "Backups", "st": "Backups", "d": "3-2-1 backups, encrypted, restricted access, and restore testing?", "l": "Start assessment", "href": "#diagnostico", "gap": true}]</script></div></div>
+</div></div></section>
+<section class="sec sec--soft" id="contacto"><div class="wrap"><div class="ct">
+<div class="ct__side dots">
+<span class="livepill"><i style="background:#4ADE80"></i>We reply within 1 business day</span>
+<h2>Want the full report?</h2>
+<p style="margin:0;font-size:17px">We deliver the full PDF report with a 30, 60 and 90-day plan. Your assessment answers are attached to the request automatically.</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<a class="ct__m" href="mailto:admin@hexasecsas.com"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#21D4E8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><strong>admin@hexasecsas.com</strong></span></a>
+<a class="ct__m" href="https://wa.me/573150643201" rel="noopener" target="_blank"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#21D4E8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span><span><small>WhatsApp</small><strong>+57 315 064 3201</strong></span></a>
+<span class="ct__m"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#21D4E8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Office</small><strong>Bogotá D.C., Colombia</strong></span></span>
 </div>
-<div class="hero__card" data-hero-visual="">
-<div class="card" data-reveal="">
-<h2 class="card__title">What you get</h2>
-<p class="card__text">
-          A clear snapshot of your cybersecurity posture to prioritize actions and reduce risk.
-        </p>
-<div class="stats">
-<div class="stat" data-reveal="">
-<div class="stat__label">Time</div>
-<div class="stat__value">2–3 min</div>
+<div class="ct__next"><small>WHAT HAPPENS NEXT?</small><div><b>1</b>We contact you within one business day</div><div><b>2</b>We understand your scope and standards</div><div><b>3</b>You receive a clear proposal</div></div>
 </div>
-<div class="stat" data-reveal="">
-<div class="stat__label">Output</div>
-<div class="stat__value">Score + Radar</div>
-</div>
-<div class="stat" data-reveal="">
-<div class="stat__label">Focus</div>
-<div class="stat__value">Risk &amp; Compliance</div>
-</div>
-</div>
-<div class="notice">
-<strong>Tip:</strong> You can request the full report with a 30/60/90-day action plan.
-        </div>
-</div>
-</div>
-</div>
-</section>
-<section class="section gap-process" id="how"><div class="container"><span class="gap-kicker">FROM ANSWERS TO ACTION</span><h2>How it works</h2><p class="gap-process__intro">Four steps to understand where to start.</p><ol class="gap-journey"><li class="gap-journey__step"><div class="gap-journey__node"><span class="gap-journey__number">01</span></div><div class="gap-journey__card"><svg aria-hidden="true" viewBox="0 0 24 24" class="gap-journey__icon"><path d="M8 5h12v17H4V5h4M8 3h8v4H8zM8 12h8M8 16h5"/></svg><h3>Answer</h3><p>Select the status of 12 security controls.</p></div></li><li class="gap-journey__step"><div class="gap-journey__node"><span class="gap-journey__number">02</span></div><div class="gap-journey__card"><svg aria-hidden="true" viewBox="0 0 24 24" class="gap-journey__icon"><path d="M4 20V4M4 20h17M8 16v-4M13 16V8M18 16V5"/></svg><h3>Calculate</h3><p>Get a maturity score and your main gaps.</p></div></li><li class="gap-journey__step"><div class="gap-journey__node"><span class="gap-journey__number">03</span></div><div class="gap-journey__card"><svg aria-hidden="true" viewBox="0 0 24 24" class="gap-journey__icon"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v9l7 5M3 12h9"/></svg><h3>Visualize</h3><p>Explore results in a radar chart by control.</p></div></li><li class="gap-journey__step"><div class="gap-journey__node"><span class="gap-journey__number">04</span></div><div class="gap-journey__card"><svg aria-hidden="true" viewBox="0 0 24 24" class="gap-journey__icon"><path d="M5 20V4M5 4h14l-3 5 3 5H5M10 18l3 3 7-7"/></svg><h3>Decide</h3><p>Prioritize actions and request support if needed.</p></div></li></ol></div></section>
-<section class="section gap-start" id="start"><div class="container"><div class="gap-start__panel"><span class="gap-kicker">YOUR FIRST STEP IN CYBERSECURITY</span><h2>Find where to focus<br/>your security efforts.</h2><p>Start the free GAP assessment and get initial guidance to prioritize actions in your business.</p><ul class="gap-start__benefits"><li>12 controls</li><li>No registration</li><li>Instant result</li></ul><div class="gap-start__action"><button class="btn btn--motion" id="openGapModalBtn2" type="button">Start free assessment</button></div><p class="gap-start__note">Preliminary assessment based on your answers. It does not replace an audit.</p></div></div></section>
-<section class="section" id="contact">
-<div class="container">
-<h2 data-reveal="">Contact</h2>
-<p class="muted" data-reveal="">Request the complete report, an audit proposal or advisory support.</p>
-<div class="contact">
-<div class="contact__info" data-reveal="">
-<div class="info-box" data-reveal="">
-<h3>Email</h3>
-<p><a href="mailto:admin@hexasecsas.com">admin@hexasecsas.com</a></p>
-</div>
-<div class="info-box" data-reveal="">
-<h3>Location</h3>
-<p>Bogotá D.C., Colombia</p>
-</div>
-<div class="info-box" data-reveal="">
-<h3>Focus</h3>
-<p>Cybersecurity • Audit • ISO/IEC 27001</p>
-</div>
-</div>
-<form action="https://formspree.io/f/xyezodoz" accept-charset="UTF-8" autocomplete="on" class="form" data-reveal="" id="contactForm" method="POST">
-<div class="form__intro"><span class="eyebrow">LET’S DISCUSS YOUR NEEDS</span><h3>Request an assessment</h3><p>We will respond within approximately one business day.</p></div><label>Company<input maxlength="120" name="company_name" placeholder="Organization name" type="text"/></label><label>Name
-            <input maxlength="80" name="name" required="" type="text"/>
-</label>
-<label>Email
-            <input maxlength="120" name="email" required="" type="email"/>
-</label><label>Service of interest<select name="service"><option value="">Select an option</option><option>Cybersecurity audit</option><option>Vulnerability assessment</option><option>ISO/IEC 27001 preparation</option><option>Training and advisory</option></select></label>
-<label>Company city<input autocomplete="address-level2" maxlength="100" name="city" placeholder="E.g. Medellín, Cali or Ibagué" type="text"/></label>
-<input name="landing_page" type="hidden" value="/en/gap/"/>
-<label>Message
-            <textarea maxlength="1000" name="message" required="" rows="5"></textarea>
-</label>
-<input name="request_id" type="hidden" value=""/><input name="form_language" type="hidden" value="en"/><input name="_subject" type="hidden" value="New website request | HexaSec S.A.S."/><input name="source" type="hidden" value="https://hexasecsas.com/en/gap/"/><input autocomplete="off" class="hp-field" name="_gotcha" tabindex="-1" type="text"/>
-<input id="gap_score" name="gap_score" type="hidden"/>
-<input id="gap_top_gaps" name="gap_top_gaps" type="hidden"/>
-<input id="gap_answers" name="gap_answers" type="hidden"/>
-<label class="humanRow">
-<input id="humanCheck" required="" type="checkbox"/>
-            I confirm that I am human
-          </label>
-<button class="btn btn--motion" type="submit">Send message</button>
-<p aria-live="polite" class="small muted" id="formStatus">The submission status will appear here. You can also contact us by email.</p>
+<form class="ct__form" id="contactForm" action="https://formspree.io/f/xyezodoz" method="POST" accept-charset="UTF-8" autocomplete="on">
+<div class="full" style="display:flex;flex-direction:column;gap:4px"><strong style="font-family:var(--display);font-size:24px;color:#0A192D">Request your assessment</strong><span style="font-size:15px;color:#667085">Tell us what you need and we will prepare a proposal.</span></div>
+<label>Name<input name="name" type="text" maxlength="80" required autocomplete="name" placeholder="Your name"></label>
+<label>Company<input name="company_name" type="text" maxlength="120" autocomplete="organization" placeholder="Organization name"></label>
+<label>Email<input name="email" type="email" maxlength="120" required autocomplete="email" placeholder="you@company.com"></label>
+<label>Service<select name="service"><option value="">Select an option</option><option>ISO/IEC 27001 internal audit</option><option>ISO/IEC 42001 · Artificial intelligence</option><option>ISO 9001 · Quality management</option><option>Cybersecurity audit</option><option>Vulnerability assessment</option><option>Training and advisory</option><option>ISO/IEC 27001 preparation</option></select></label>
+<label class="full">Company city<input name="city" type="text" maxlength="100" autocomplete="address-level2" placeholder="E.g. Bogotá, Medellín, Cali"></label>
+<label class="full">Message<textarea name="message" rows="4" maxlength="1000" required placeholder="E.g. We need the internal audit before our certification in March."></textarea></label>
+<label class="full consent"><input type="checkbox" name="data_consent" value="Authorizes data processing (Law 1581 of 2012)" required><span>I authorize HexaSec S.A.S. to process my personal data under its <a href="/en/data-protection-policy/">Data protection policy</a> (Colombian Law 1581 of 2012).</span></label>
+<input name="landing_page" type="hidden" value="/en/gap/"><input name="request_id" type="hidden" value=""><input name="form_language" type="hidden" value="en"><input name="_subject" type="hidden" value="New GAP assessment request | HexaSec S.A.S."><input name="source" type="hidden" value="https://hexasecsas.com/en/gap/">
+<input class="hp-field" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input id="gap_score" name="gap_score" type="hidden"><input id="gap_top_gaps" name="gap_top_gaps" type="hidden"><input id="gap_answers" name="gap_answers" type="hidden">
+<div class="cf-turnstile full" data-sitekey="0x4AAAAAAG7LUG6xTc6zWJn9" data-language="es" data-theme="light" data-size="flexible"></div>
+<button class="btn2 btn2--primary full" type="submit">Send request →</button>
+<p class="ct__note full" id="formStatus" aria-live="polite"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#667085" stroke-width="1.8" aria-hidden="true" style="width:15px;height:15px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Your data is handled confidentially.</p>
 </form>
-</div>
-</div>
-</section>
+</div></div></section>
 </main>
-<footer class="footer"><div class="container footer__grid"><div class="footer__brand"><div class="brand brand--footer"><img alt="" class="brand__logo" src="/img/H.png"/><div><strong>HexaSec S.A.S.</strong><p>Cybersecurity, audit and compliance with a practical, risk-based approach.</p></div></div></div><div><h3>Services</h3><a href="/en/index.html#servicios">Audit</a><a href="/en/index.html#servicios">Vulnerabilities</a><a href="/en/index.html#servicios">ISO/IEC 27001</a></div><div><h3>Resources</h3><a href="/en/gap/index.html">GAP Assessment</a><a href="/en/index.html#metodo">Methodology</a></div><div><h3>Contact</h3><a href="mailto:admin@hexasecsas.com">admin@hexasecsas.com</a><span>Bogotá D.C., Colombia</span><a href="/index.html">Spanish version</a></div></div><div class="container footer__bottom"><span class="footer__legal">© <span id="year"></span> HexaSec S.A.S. · Bogotá D.C., Colombia · All rights reserved.</span></div></footer>
-<!-- GAP MODAL (same structure, English labels loaded via JS) -->
-<div aria-hidden="true" aria-labelledby="gapModalTitle" aria-modal="true" class="modal" id="gapModal" role="dialog">
+<footer class="ftr"><div class="wrap">
+<div class="ftr__in">
+<div class="ftr__brand"><img src="/img/hexasec-logo-horizontal-blanco.png" alt="HexaSec" width="135" height="44"><span style="max-width:300px">Cybersecurity, audit and compliance with a practical, risk-based approach.</span></div>
+<div class="ftr__col"><strong>Services (ES)</strong><a href="/auditoria-ciberseguridad/" hreflang="es">Audit</a><a href="/analisis-vulnerabilidades/" hreflang="es">Vulnerabilities</a><a href="/consultoria-iso-27001/" hreflang="es">ISO/IEC 27001</a><a href="/auditoria-iso-42001/" hreflang="es">ISO/IEC 42001</a><a href="/auditoria-iso-9001/" hreflang="es">ISO 9001</a></div>
+<div class="ftr__col"><strong>Resources</strong><a href="/en/gap/">GAP assessment</a><a href="/en/blog/">Blog</a><a href="/cobertura/" hreflang="es">Coverage (ES)</a><a href="/">Español</a></div>
+<div class="ftr__col"><strong>Legal</strong><a href="/en/data-protection-policy/">Data protection</a><a href="/en/responsible-disclosure/">Responsible disclosure</a></div>
+</div>
+<div class="ftr__legal">© <span id="year">2027</span> HexaSec S.A.S. · NIT 902.037.522-5 · Calle 45F # 16-54, Bogotá D.C., Colombia</div>
+</div></footer>
+<div aria-hidden="true" aria-modal="true" class="modal" id="gapModal" role="dialog">
 <div class="modal__overlay" data-close="true"></div>
-<div class="modal__panel">
+<div aria-label="GAP assessment" class="modal__panel" role="document">
 <div class="modal__head">
 <div>
-<div class="modal__identity"><span class="modal__icon" aria-hidden="true">⌁</span><div><span class="modal__kicker">INTERACTIVE ASSESSMENT</span><div class="modal__title" id="gapModalTitle">GAP Assessment (sample)</div>
-<div class="modal__sub">12 key controls • immediate score • improvement priorities</div></div></div>
+<div class="modal__identity"><span aria-hidden="true" class="modal__icon">⌁</span><div><span class="modal__kicker">INTERACTIVE ASSESSMENT</span><strong>Cybersecurity GAP assessment</strong>
+<p class="modal__sub">12 key controls • immediate score • improvement priorities</p></div></div>
 </div>
 <button aria-label="Close" class="modal__close" data-close="true" type="button">✕</button>
 </div>
 <div class="modal__body">
-<form id="gapFormModal">
+<form class="gapForm" id="gapFormModal">
 <div class="gapGrid" id="gapGridModal"></div>
 <div class="gapActions">
 <button class="btn btn--motion" type="submit">View result</button>
 <button class="btn btn--ghost btn--motion" id="gapResetBtn" type="button">Reset</button>
 </div>
-<p class="small muted" id="gapHintModal"></p>
+<p aria-live="polite" class="small muted" id="gapHintModal"></p>
 </form>
-<div class="gapPreview" hidden="" id="gapPreviewModal">
+<div aria-live="polite" class="gapPreview" hidden="" id="gapPreviewModal">
 <div class="gapCard">
 <div class="gapTop">
 <div>
@@ -201,32 +121,42 @@
 </div>
 <div class="gapBadge" id="gapBadgeModal">Risk</div>
 </div>
-<p class="muted" id="gapSummaryModal"></p>
-<div class="radarWrap">
+<p class="gap-summary" id="gapSummaryModal"></p>
+<div aria-label="Radar chart" class="radarWrap">
 <canvas height="420" id="gapRadarModal" width="520"></canvas>
+<div class="gap-note">
+              Axes: controls (ID) • Scale 0–100 • N/A is excluded from the average.
+            </div>
 </div>
-<h3 style="margin-top:14px">Top gaps</h3>
+<div class="gapTeaser">
+<h3 class="gap-findings-title">Main gaps</h3>
 <ul id="gapFindingsModal"></ul>
-<a class="btn btn--motion" href="#contact" id="gapCTAModal">
-            Request full report &amp; quote
-          </a>
+</div>
+<div class="gapLock">
+<div class="notice" role="note">
+<strong>Complete PDF report:</strong> GAP detallado + priorización + plan de acción 30/60/90 días.
+            </div>
+<a class="btn btn--motion" href="#contacto" id="gapCTAModal">Request complete report</a>
+<p class="gap-summary">
+              *The sample does not include evidence review or detailed recommendations for each control.
+            </p>
 </div>
 </div>
 </div>
 </div>
 </div>
-<script defer="" src="../../js/script-en.js?v=gap-results1"></script>
+</div>
 
-<!-- HexaBot Widget v22 -->
+<!-- HexaBot Widget v24 · animated avatar -->
 <div id="hexabot-widget" data-lang="en">
   <button id="hexabot-toggle" type="button" aria-label="Open HexaBot chat" aria-controls="hexabot-panel" aria-expanded="false">
-    <span class="hexabot-dot" aria-hidden="true"></span>
+    <span class="hexabot-toggle__avatar" aria-hidden="true"><span class="hexabot-core hexabot-core--toggle"><span class="hexabot-face"><span class="hexabot-eye"></span><span class="hexabot-eye"></span></span><span class="hexabot-core__spark"></span></span></span>
     <span>Chat with HexaBot</span>
   </button>
   <section id="hexabot-panel" aria-hidden="true" aria-label="Chat with HexaBot">
     <header id="hexabot-header">
       <div class="hexabot-header__identity">
-        <span class="hexabot-header__mark" aria-hidden="true">H</span>
+        <span class="hexabot-header__mark" aria-hidden="true"><span class="hexabot-core hexabot-core--header"><span class="hexabot-face"><span class="hexabot-eye"></span><span class="hexabot-eye"></span></span><span class="hexabot-core__spark"></span></span></span>
         <div><strong>HexaBot</strong><p>HexaSec S.A.S. · Technical and commercial assistant</p></div>
       </div>
       <div class="hexabot-header__actions">
@@ -244,7 +174,12 @@
     <p class="hexabot-disclaimer">HexaBot can make mistakes. It does not replace a professional audit or assessment.</p>
   </section>
 </div>
-<script defer src="../../js/hexabot.js?v=24"></script>
-<script defer src="/js/contact-form.js?v=3"></script>
+<script defer src="/js/hexabot.js?v=24"></script>
+<script defer src="/js/script-en.js?v=v2"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script defer src="/js/contact-form.js?v=5"></script>
+<script defer src="/js/promo.js?v=1"></script>
+<script defer src="/js/panal.js?v=2"></script>
+<script defer src="/js/home.js?v=1"></script>
 </body>
 </html>

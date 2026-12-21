@@ -1,48 +1,79 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#050b18">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Solicitud recibida | HexaSec S.A.S.</title>
-  <link rel="stylesheet" href="./css/styles.css?v=22">
-  <link rel="icon" href="./img/favicon.png" type="image/png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gracias | HexaSec</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a192d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/v2.css?v=1">
 </head>
-<body class="thankyou-page">
-  <main class="thankyou-shell">
-    <section class="thankyou-card" aria-labelledby="thanksTitle">
-      <a class="brand thankyou-brand" href="./index.html" aria-label="Volver al inicio de HexaSec">
-        <img class="brand__logo" src="./img/H.png" alt="Logo HexaSec S.A.S.">
-        <span class="brand__name">HexaSec S.A.S.</span>
-      </a>
-      <div class="thankyou-icon" aria-hidden="true">✓</div>
-      <span class="eyebrow" id="thanksKicker">CONFIRMACIÓN DE ENVÍO</span>
-      <h1 id="thanksTitle">Gracias por contactarnos.</h1>
-      <p class="lead" id="thanksLead">FormSubmit confirmó el envío. Nuestro equipo revisará tu solicitud en un plazo estimado de un día hábil.</p>
-      <div class="thankyou-reference" id="referenceBox" hidden>
-        <span>Referencia</span>
-        <strong id="referenceValue"></strong>
+<body class="v2">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="hdr header">
+<div class="hdr__in">
+<a class="hdr__logo" href="/" aria-label="HexaSec, inicio"><img src="/img/hexasec-logo-horizontal-navy.png" alt="HexaSec" width="123" height="40"></a>
+<nav class="hdr__nav" aria-label="Navegación principal"><a href="/#servicios">Servicios</a><a href="/#iso">Normas ISO</a><a href="/#diagnostico">Diagnóstico GAP</a><a href="/blog/">Blog</a><a href="/#contacto">Contacto</a></nav>
+<div class="hdr__right">
+<span class="lang" aria-label="Idioma"><a href="/" aria-current="page">ES</a> | <a href="/en/" hreflang="en">EN</a></span>
+<a class="btn2 btn2--dark btn2--sm hdr__cta" href="/#contacto">Solicitar evaluación</a>
+<button class="menu-btn2" id="menuBtn" type="button" aria-label="Abrir menú" aria-controls="mobileNav" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="#0a192d" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<nav class="mnav" id="mobileNav" aria-label="Menú móvil" hidden><a href="/#servicios">Servicios</a><a href="/#iso">Normas ISO</a><a href="/#diagnostico">Diagnóstico GAP</a><a href="/blog/">Blog</a><a href="/#contacto">Contacto</a></nav>
+</header>
+<main id="contenido">
+<section class="page-hero" style="min-height:62vh;display:flex;align-items:center"><div class="wrap" style="display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+<span style="display:inline-flex;width:64px;height:73px;align-items:center;justify-content:center;background:#0A192D;color:#21D4E8;font-size:30px;font-weight:700;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)" aria-hidden="true">✓</span>
+<span class="kicker" id="thanksKicker">CONFIRMACIÓN DE ENVÍO</span><h1 id="thanksTitle">Gracias por contactarnos.</h1><p class="sec__lead" id="thanksLead">Recibimos tu solicitud. Nuestro equipo la revisará en un plazo estimado de un día hábil.</p>
+<div id="referenceBox" hidden style="display:flex;gap:10px;align-items:center;padding:10px 16px;border-radius:999px;background:#fff;border:1px solid #dce6f2"><span>Referencia</span><strong id="referenceValue"></strong></div>
+<p id="thanksNote" style="margin:0;color:#667085">Si necesitas agregar información, escríbenos a admin@hexasecsas.com.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn2 btn2--primary" href="/">Volver al inicio</a><a class="btn2 btn2--ghost" href="/gap/">Diagnóstico GAP</a></div></div></section>
+<script defer src="/js/thanks.js"></script>
+</main>
+<footer class="ftr"><div class="wrap">
+<div class="ftr__in">
+<div class="ftr__brand"><img src="/img/hexasec-logo-horizontal-blanco.png" alt="HexaSec" width="135" height="44"><span style="max-width:300px">Ciberseguridad, auditoría y cumplimiento con enfoque práctico y basado en riesgo.</span></div>
+<div class="ftr__col"><strong>Servicios</strong><a href="/auditoria-ciberseguridad/">Auditoría</a><a href="/analisis-vulnerabilidades/">Vulnerabilidades</a><a href="/consultoria-iso-27001/">ISO/IEC 27001</a><a href="/auditoria-iso-42001/">ISO/IEC 42001</a><a href="/auditoria-iso-9001/">ISO 9001</a></div>
+<div class="ftr__col"><strong>Recursos</strong><a href="/gap/">Diagnóstico GAP</a><a href="/blog/">Blog</a><a href="/cobertura/">Cobertura</a><a href="/en/">English</a></div>
+<div class="ftr__col"><strong>Legal</strong><a href="/politica-de-datos/">Tratamiento de datos</a><a href="/divulgacion-responsable/">Divulgación responsable</a></div>
+</div>
+<div class="ftr__legal">© <span id="year">2027</span> HexaSec S.A.S. · NIT 902.037.522-5 · Calle 45F # 16-54, Bogotá D.C., Colombia</div>
+</div></footer>
+<!-- HexaBot Widget v24 · animated avatar -->
+<div id="hexabot-widget" data-lang="es">
+  <button id="hexabot-toggle" type="button" aria-label="Abrir chat de HexaBot" aria-controls="hexabot-panel" aria-expanded="false">
+    <span class="hexabot-toggle__avatar" aria-hidden="true"><span class="hexabot-core hexabot-core--toggle"><span class="hexabot-face"><span class="hexabot-eye"></span><span class="hexabot-eye"></span></span><span class="hexabot-core__spark"></span></span></span>
+    <span>Habla con HexaBot</span>
+  </button>
+  <section id="hexabot-panel" aria-hidden="true" aria-label="Chat con HexaBot">
+    <header id="hexabot-header">
+      <div class="hexabot-header__identity">
+        <span class="hexabot-header__mark" aria-hidden="true"><span class="hexabot-core hexabot-core--header"><span class="hexabot-face"><span class="hexabot-eye"></span><span class="hexabot-eye"></span></span><span class="hexabot-core__spark"></span></span></span>
+        <div><strong>HexaBot</strong><p>HexaSec S.A.S. · Asistente técnico y comercial</p></div>
       </div>
-      <p class="muted" id="thanksNote">También deberías recibir un correo automático de confirmación en la dirección que registraste.</p>
-      <div class="thankyou-actions">
-        <a class="btn btn--motion" href="./index.html">Volver al inicio</a>
-        <a class="btn btn--ghost btn--motion" href="./gap/index.html">Diagnóstico GAP</a>
+      <div class="hexabot-header__actions">
+        <button id="hexabot-clear" type="button" aria-label="Nueva conversación" title="Nueva conversación">↻</button>
+        <button id="hexabot-close" type="button" aria-label="Cerrar chat">×</button>
       </div>
-    </section>
-  </main>
-  <script>
-    const ref = new URLSearchParams(location.search).get('ref');
-    const box = document.getElementById('referenceBox');
-    if (ref) {
-      document.getElementById('referenceValue').textContent = ref;
-      box.hidden = false;
-    } else {
-      document.getElementById('thanksKicker').textContent = 'PÁGINA DE CONFIRMACIÓN';
-      document.getElementById('thanksTitle').textContent = 'Esta página confirma solicitudes enviadas.';
-      document.getElementById('thanksLead').textContent = 'No encontramos una referencia de envío en la URL. Para registrar una solicitud, utiliza el formulario de contacto.';
-      document.getElementById('thanksNote').textContent = 'Si acabas de enviar el formulario y llegaste aquí sin referencia, contáctanos en admin@hexasecsas.com.';
-    }
-  </script>
+    </header>
+    <div class="hexabot-presence"><span class="hexabot-presence__dot" aria-hidden="true"></span><span id="hexabot-status" aria-live="polite">Listo para ayudarte</span></div>
+    <div id="hexabot-messages" class="hexabot-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+    <form id="hexabot-form" class="hexabot-form" autocomplete="off">
+      <label class="sr-only" for="hexabot-input">Mensaje para HexaBot</label>
+      <textarea id="hexabot-input" rows="1" maxlength="2000" placeholder="Escribe tu mensaje…" aria-label="Mensaje para HexaBot"></textarea>
+      <button id="hexabot-send" type="submit" aria-label="Enviar mensaje"><span aria-hidden="true">➤</span></button>
+    </form>
+    <p class="hexabot-disclaimer">HexaBot puede cometer errores. No sustituye una auditoría o evaluación profesional.</p>
+  </section>
+</div>
+<script defer src="/js/hexabot.js?v=24"></script>
+
+<script defer src="/js/script.js?v=v2"></script>
 </body>
 </html>

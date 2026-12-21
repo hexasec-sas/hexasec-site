@@ -1,229 +1,166 @@
 <!DOCTYPE html>
-
 <html lang="es">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="HexaSec S.A.S. - Ciberseguridad, auditoría, análisis de vulnerabilidades e ISO/IEC 27001 en Colombia." name="description"/>
-<meta content="#050b18" name="theme-color"/>
-<title>Ciberseguridad e ISO 27001 en Colombia | HexaSec</title>
-<link href="./css/styles.css?v=gap-results1" rel="stylesheet"/>
-<link href="./img/favicon.png" rel="icon" type="image/png"/>
-<meta content="strict-origin-when-cross-origin" name="referrer"/><link rel="canonical" href="https://hexasecsas.com/"/>
-<link rel="alternate" hreflang="es" href="https://hexasecsas.com/"/>
-<link rel="alternate" hreflang="en" href="https://hexasecsas.com/en/index.html"/>
-<link rel="alternate" hreflang="x-default" href="https://hexasecsas.com/"/>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://hexasecsas.com/#organization", "name": "HexaSec S.A.S.", "url": "https://hexasecsas.com/", "email": "admin@hexasecsas.com", "address": {"@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO"}}</script>
-<link rel="stylesheet" href="/css/holographic.css?v=2"/></head>
-<body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciberseguridad y auditoría interna ISO en Colombia | HexaSec</title>
+<meta name="description" content="HexaSec S.A.S.: auditoría de ciberseguridad, análisis de vulnerabilidades y auditoría interna ISO/IEC 27001, ISO/IEC 42001 e ISO 9001 para empresas en Colombia. Diagnóstico GAP gratuito.">
+<meta name="theme-color" content="#0a192d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://hexasecsas.com/">
+<link rel="alternate" hreflang="es" href="https://hexasecsas.com/">
+<link rel="alternate" hreflang="en" href="https://hexasecsas.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://hexasecsas.com/">
+<meta property="og:title" content="HexaSec · Riesgos claros. Decisiones seguras.">
+<meta property="og:description" content="Ciberseguridad y auditoría interna ISO/IEC 27001, 42001 e ISO 9001 en Colombia.">
+<meta property="og:url" content="https://hexasecsas.com/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/v2.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://hexasecsas.com/#organization", "name": "HexaSec S.A.S.", "url": "https://hexasecsas.com/", "logo": "https://hexasecsas.com/img/hexasec-logo-horizontal-navy.png", "email": "admin@hexasecsas.com", "taxID": "902.037.522-5", "address": {"@type": "PostalAddress", "streetAddress": "Calle 45F # 16-54", "addressLocality": "Bogotá D.C.", "addressCountry": "CO"}, "areaServed": "CO"}</script>
+</head>
+<body class="v2">
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<header class="header">
-<div class="container header__inner">
-<a aria-label="HexaSec S.A.S inicio" class="brand" href="./index.html">
-<img alt="Logo HexaSec S.A.S" class="brand__logo" loading="eager" src="./img/H.png"/>
-<div class="brand__text">
-<div class="brand__name">HexaSec S.A.S</div>
-<div class="brand__tag">Ciberseguridad • Auditoría • ISO/IEC 27001</div>
-</div>
-</a>
-<div class="header__right">
-<div aria-label="Selector de idioma" class="lang-switch">
-<a aria-current="page" class="active" href="./index.html">ES</a>
-<span>·</span>
-<a href="./en/index.html">EN</a>
-</div>
-<button aria-controls="mobileNav" aria-expanded="false" aria-label="Abrir menú" class="menu-btn" id="menuBtn" type="button">
-<span></span>
-</button>
-<nav aria-label="Navegación principal" class="nav">
-<a href="#servicios">Servicios</a>
-<a href="/cobertura/">Cobertura</a>
-<a href="#diagnostico" id="openGapFromNav">Diagnóstico GAP</a>
-<a class="btn btn--small nav__contacto btn--motion" href="#contacto">Contacto</a>
-</nav>
+<header class="hdr header">
+<div class="hdr__in">
+<a class="hdr__logo" href="/" aria-label="HexaSec, inicio"><img src="/img/hexasec-logo-horizontal-navy.png" alt="HexaSec" width="123" height="40"></a>
+<nav class="hdr__nav" aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#iso">Normas ISO</a><a href="#diagnostico" id="openGapFromNav">Diagnóstico GAP</a><a href="/blog/">Blog</a><a href="#contacto">Contacto</a></nav>
+<div class="hdr__right">
+<span class="lang" aria-label="Idioma"><a href="/" aria-current="page">ES</a> | <a href="/en/" hreflang="en">EN</a></span>
+<a class="btn2 btn2--dark btn2--sm hdr__cta" href="#contacto">Solicitar evaluación</a>
+<button class="menu-btn2" id="menuBtn" type="button" aria-label="Abrir menú" aria-controls="mobileNav" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="#0a192d" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </div>
-<nav aria-label="Menú móvil" class="nav--mobile" hidden="" id="mobileNav">
-<a href="#servicios">Servicios</a>
-<a href="/cobertura/">Cobertura</a>
-<a href="#diagnostico" id="openGapFromNavMobile">Diagnóstico GAP</a>
-<a class="btn nav__contacto btn--motion" href="#contacto">Contacto</a>
-</nav>
+<nav class="mnav" id="mobileNav" aria-label="Menú móvil" hidden><a href="#servicios">Servicios</a><a href="#iso">Normas ISO</a><a href="#diagnostico" id="openGapFromNavMobile">Diagnóstico GAP</a><a href="/blog/">Blog</a><a href="#contacto">Contacto</a></nav>
 </header>
+
 <main id="contenido">
-<section class="hero hero--premium hero--motion"><span aria-hidden="true" class="hero__orb hero__orb--cyan"></span><span aria-hidden="true" class="hero__orb hero__orb--violet"></span>
-<div class="container hero__grid">
-<div class="hero__content">
-<p class="pill" data-hero-item="1">Sede en Bogotá • Atención a empresas en Colombia</p>
-<h1 data-hero-item="2">Ciberseguridad para empresas en Colombia: <span class="text-gradient">riesgos claros, decisiones seguras.</span></h1>
-<p class="lead" data-hero-item="3">
-          Ayudamos a organizaciones a fortalecer su seguridad con auditorías, análisis de vulnerabilidades
-          y preparación práctica para <strong>ISO/IEC 27001</strong>.
-        </p>
-<div class="hero__actions" data-hero-item="4">
-<button class="btn btn--motion" id="openGapModalBtn" type="button">Evaluar mi seguridad en 3 minutos</button>
-<a class="btn btn--ghost btn--motion" href="#servicios">Ver servicios</a>
+<section class="hero2" id="inicio">
+<div class="blob" aria-hidden="true" style="left:8%;top:470px;width:420px;height:420px;background:#9FE7F1;filter:blur(90px);opacity:.7"></div>
+<div class="blob" aria-hidden="true" style="right:6%;top:420px;width:460px;height:460px;background:#A9CBF2;filter:blur(100px);opacity:.75;animation-delay:-6s"></div>
+<div aria-hidden="true" style="position:absolute;left:50%;top:520px;width:360px;height:360px;margin-left:-180px;border-radius:50%;background:#21D4E8;filter:blur(120px);opacity:.35"></div>
+<div class="hero2__copy">
+<span class="tag fx" data-promo><b>Nuevo</b>Auditoría interna ISO/IEC 42001 para inteligencia artificial</span>
+<h1 class="fx d1">Riesgos claros.<br><span>Decisiones seguras.</span></h1>
+<p class="hero2__lead fx d2">Auditamos y preparamos a tu empresa para certificarse en ISO/IEC 27001, ISO/IEC 42001 e ISO 9001, con un equipo cercano que habla claro.</p>
+<div class="hero2__cta fx d3"><a class="btn2 btn2--primary btn2--lg" href="#diagnostico" id="openGapModalBtn">Evaluar mi seguridad gratis →</a><a class="btn2 btn2--ghost btn2--lg" href="#servicios">Ver servicios</a></div>
 </div>
-<ul class="checks" data-hero-item="5">
-<li>Resultados claros y accionables</li>
-<li>Enfoque práctico para pymes y empresas en crecimiento</li>
-<li>Buenas prácticas alineadas a ISO/IEC 27001:2022</li>
-</ul>
-</div>
-<div class="hero__card" data-hero-visual=""><div class="holo-scene" data-motion-scene>
-<div class="holo-art" aria-hidden="true"><div class="holo-halo"></div>
-<svg class="holo-emblem" viewBox="0 0 400 420" fill="none" xmlns="http://www.w3.org/2000/svg"><defs>
-<linearGradient id="emblem-metal" x1="70" y1="65" x2="335" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#effbff"/><stop offset=".23" stop-color="#92d8ff"/><stop offset=".48" stop-color="#178dff"/><stop offset=".72" stop-color="#0045bb"/><stop offset="1" stop-color="#42e2ff"/></linearGradient>
-<linearGradient id="emblem-light" x1="125" y1="100" x2="270" y2="305" gradientUnits="userSpaceOnUse"><stop stop-color="white"/><stop offset=".55" stop-color="#e1f4ff"/><stop offset="1" stop-color="#76bcff"/></linearGradient>
-<linearGradient id="emblem-glass" x1="100" y1="85" x2="290" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#a7e4ff" stop-opacity=".12"/><stop offset=".48" stop-color="#042441" stop-opacity=".05"/><stop offset="1" stop-color="#0a3f72" stop-opacity=".4"/></linearGradient></defs>
-<path d="m200 39 139 80v160l-139 80-139-80V119Z" fill="#03162a" fill-opacity=".7" stroke="#4bbaff" stroke-opacity=".25"/>
-<path d="m200 28 139 80v160l-139 80-139-80V108Zm0 29L86 123v130l114 66 114-66V123Z" fill="url(#emblem-metal)" fill-rule="evenodd"/>
-<path d="m200 28 139 80-25 15-114-66-114 66-25-15Z" fill="#c4edff" fill-opacity=".38"/>
-<path d="m61 108 25 15v130l-25 15Z" fill="#d9f2ff" fill-opacity=".65"/>
-<path d="m339 108-25 15v130l25 15Z" fill="#0069ed" fill-opacity=".8"/>
-<path d="m61 268 25-15 114 66v29Z" fill="#0273e9" fill-opacity=".7"/>
-<path d="m339 268-25-15-114 66v29Z" fill="#24c8ff" fill-opacity=".65"/>
-<path d="m200 57 114 66v130l-114 66-114-66V123Z" fill="url(#emblem-glass)" stroke="#8ce2ff" stroke-opacity=".3"/>
-<path d="m130 129 33-19v65h74v-65l33 19v123l-33 19v-64h-74v64l-33-19Z" fill="url(#emblem-light)"/>
-<path d="m130 129 33-19v65h74v-65l33 19" stroke="#fff" stroke-opacity=".65" stroke-width="1.5"/>
-<path class="holo-trace" d="m200 28 139 80v160l-139 80-139-80V108Z" stroke="#e9fcff" stroke-width="2" pathLength="100" stroke-dasharray="8 92"/>
-<path d="m200 28 139 80v160l-139 80-139-80V108Z" stroke="#c7eeff" stroke-opacity=".5"/>
-</svg><div class="holo-floor"></div></div>
-<div class="holo-wordmark"><strong>HexaSec</strong><span>SEGURIDAD DIGITAL</span></div>
-<button type="button" class="holo-pause" aria-pressed="false" data-motion-toggle>Pausar efectos</button></div></div>
-</div>
-</section><section aria-label="Marcos y capacidades" class="trust-bar" data-reveal="">
-<div class="container trust-bar__inner"><span>Evaluaciones alineadas con</span><strong>ISO/IEC 27001:2022</strong><strong>ISO 9001:2015</strong><strong>Gestión de riesgos</strong></div>
+<div class="hero2__panal fx d4"><div data-panal data-theme="light" data-layout="below" data-cell="120" data-height="470" data-label="Panal con los servicios de HexaSec"><script type="application/json">[{"ic": "logo", "k": "HEXASEC", "t": "HexaSec", "d": "Ciberseguridad y auditoría interna para empresas en Colombia. Arrastra el panal para conocer nuestros servicios.", "l": "Ver servicios", "href": "#servicios"}, {"ic": "shield", "k": "SERVICIO", "t": "Auditoría de ciberseguridad", "d": "Controles, configuraciones y accesos, con un plan de remediación priorizado.", "l": "Conocer más", "href": "/auditoria-ciberseguridad/"}, {"ic": "search", "k": "SERVICIO", "t": "Vulnerabilidades", "d": "Debilidades técnicas con severidad, impacto y guía para corregirlas.", "l": "Conocer más", "href": "/analisis-vulnerabilidades/"}, {"ic": "doc", "k": "ISO/IEC", "t": "27001", "d": "Auditoría interna y preparación del sistema de gestión de seguridad de la información.", "l": "Conocer más", "href": "/consultoria-iso-27001/"}, {"ic": "chip", "k": "ISO/IEC", "t": "42001", "d": "Auditoría interna y preparación del sistema de gestión de inteligencia artificial.", "l": "Conocer el servicio", "href": "/auditoria-iso-42001/"}, {"ic": "badge", "k": "ISO", "t": "9001", "d": "Auditoría interna y preparación del sistema de gestión de calidad.", "l": "Conocer el servicio", "href": "/auditoria-iso-9001/"}, {"ic": "gauge", "k": "GRATIS", "t": "Diagnóstico GAP", "d": "12 controles, puntaje de 0 a 100 y tus brechas principales en menos de 5 minutos.", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "lock", "t": "Cifrado", "deco": true}, {"ic": "key", "t": "Accesos", "deco": true}, {"ic": "cloud", "t": "Nube", "deco": true}, {"ic": "server", "t": "Servidores", "deco": true}, {"ic": "eye", "t": "Monitoreo", "deco": true}, {"ic": "wifi", "t": "Redes", "deco": true}, {"ic": "file", "t": "Políticas", "deco": true}, {"ic": "refresh", "t": "Continuidad", "deco": true}, {"ic": "bug", "t": "Malware", "deco": true}, {"ic": "list", "t": "Controles", "deco": true}, {"ic": "user", "t": "Identidades", "deco": true}, {"ic": "box", "t": "Activos", "deco": true}, {"ic": "lock", "t": "Firewall", "deco": true}, {"ic": "key", "t": "Backups", "deco": true}, {"ic": "cloud", "t": "Riesgos", "deco": true}, {"ic": "server", "t": "Incidentes", "deco": true}, {"ic": "eye", "t": "Proveedores", "deco": true}, {"ic": "wifi", "t": "Privacidad", "deco": true}, {"ic": "file", "t": "Registros", "deco": true}, {"ic": "refresh", "t": "Parches", "deco": true}, {"ic": "bug", "t": "Correo", "deco": true}, {"ic": "list", "t": "Equipos", "deco": true}, {"ic": "user", "t": "Datos", "deco": true}, {"ic": "box", "t": "Cumplimiento", "deco": true}, {"ic": "shield", "t": "Phishing", "deco": true}, {"ic": "search", "t": "Contraseñas", "deco": true}, {"ic": "settings", "t": "MFA", "deco": true}, {"ic": "doc", "t": "Hardening", "deco": true}, {"ic": "people", "t": "Respaldo", "deco": true}, {"ic": "gauge", "t": "Alertas", "deco": true}, {"ic": "lock", "t": "Copias", "deco": true}, {"ic": "key", "t": "Permisos", "deco": true}, {"ic": "cloud", "t": "Accesos remotos", "deco": true}, {"ic": "server", "t": "Red interna", "deco": true}, {"ic": "eye", "t": "Aplicaciones", "deco": true}, {"ic": "wifi", "t": "Usuarios", "deco": true}, {"ic": "file", "t": "Licencias", "deco": true}, {"ic": "refresh", "t": "Seguridad física", "deco": true}, {"ic": "bug", "t": "Gobierno", "deco": true}, {"ic": "list", "t": "Indicadores", "deco": true}, {"ic": "user", "t": "Mejora continua", "deco": true}, {"ic": "box", "t": "Evidencias", "deco": true}, {"ic": "shield", "t": "Políticas TI", "deco": true}, {"ic": "search", "t": "Capacitación", "deco": true}, {"ic": "settings", "t": "Nube privada", "deco": true}, {"ic": "doc", "t": "Inventario", "deco": true}, {"ic": "people", "t": "Revisiones", "deco": true}, {"ic": "gauge", "t": "Planes", "deco": true}, {"ic": "lock", "t": "Pruebas", "deco": true}, {"ic": "key", "t": "Vigilancia", "deco": true}, {"ic": "cloud", "t": "Escaneos", "deco": true}, {"ic": "server", "t": "Sensores", "deco": true}, {"ic": "eye", "t": "Llaves", "deco": true}, {"ic": "wifi", "t": "Certificados", "deco": true}, {"ic": "lock", "t": "Cifrado", "deco": true}, {"ic": "wifi", "t": "Continuidad", "deco": true}, {"ic": "user", "t": "Riesgos", "deco": true}, {"ic": "doc", "t": "Equipos", "deco": true}, {"ic": "cloud", "t": "Respaldo", "deco": true}, {"ic": "refresh", "t": "Usuarios", "deco": true}, {"ic": "shield", "t": "Políticas TI", "deco": true}, {"ic": "gauge", "t": "Vigilancia", "deco": true}, {"ic": "eye", "t": "Nube", "deco": true}, {"ic": "list", "t": "Controles", "deco": true}, {"ic": "settings", "t": "Proveedores", "deco": true}, {"ic": "key", "t": "Cumplimiento", "deco": true}, {"ic": "file", "t": "Copias", "deco": true}, {"ic": "box", "t": "Seguridad física", "deco": true}, {"ic": "people", "t": "Nube privada", "deco": true}, {"ic": "server", "t": "Sensores", "deco": true}, {"ic": "bug", "t": "Monitoreo", "deco": true}, {"ic": "search", "t": "Activos", "deco": true}, {"ic": "lock", "t": "Registros", "deco": true}, {"ic": "wifi", "t": "Contraseñas", "deco": true}, {"ic": "user", "t": "Accesos remotos", "deco": true}, {"ic": "doc", "t": "Indicadores", "deco": true}, {"ic": "cloud", "t": "Revisiones", "deco": true}, {"ic": "refresh", "t": "Certificados", "deco": true}, {"ic": "shield", "t": "Políticas", "deco": true}, {"ic": "gauge", "t": "Backups", "deco": true}, {"ic": "eye", "t": "Correo", "deco": true}, {"ic": "list", "t": "Hardening", "deco": true}, {"ic": "settings", "t": "Aplicaciones", "deco": true}, {"ic": "key", "t": "Evidencias", "deco": true}, {"ic": "file", "t": "Pruebas", "deco": true}, {"ic": "box", "t": "Accesos", "deco": true}, {"ic": "people", "t": "Malware", "deco": true}, {"ic": "server", "t": "Incidentes", "deco": true}, {"ic": "bug", "t": "Datos", "deco": true}, {"ic": "search", "t": "Alertas", "deco": true}, {"ic": "lock", "t": "Licencias", "deco": true}, {"ic": "wifi", "t": "Capacitación", "deco": true}, {"ic": "user", "t": "Escaneos", "deco": true}, {"ic": "doc", "t": "Servidores", "deco": true}, {"ic": "cloud", "t": "Identidades", "deco": true}, {"ic": "refresh", "t": "Privacidad", "deco": true}, {"ic": "shield", "t": "Phishing", "deco": true}, {"ic": "gauge", "t": "Permisos", "deco": true}, {"ic": "eye", "t": "Gobierno", "deco": true}, {"ic": "list", "t": "Inventario", "deco": true}, {"ic": "settings", "t": "Llaves", "deco": true}, {"ic": "key", "t": "Redes", "deco": true}, {"ic": "file", "t": "Firewall", "deco": true}, {"ic": "box", "t": "Parches", "deco": true}, {"ic": "people", "t": "MFA", "deco": true}, {"ic": "server", "t": "Red interna", "deco": true}, {"ic": "bug", "t": "Mejora continua", "deco": true}, {"ic": "search", "t": "Planes", "deco": true}, {"ic": "lock", "t": "Cifrado", "deco": true}, {"ic": "wifi", "t": "Continuidad", "deco": true}, {"ic": "user", "t": "Riesgos", "deco": true}, {"ic": "doc", "t": "Equipos", "deco": true}, {"ic": "cloud", "t": "Respaldo", "deco": true}, {"ic": "refresh", "t": "Usuarios", "deco": true}, {"ic": "shield", "t": "Políticas TI", "deco": true}, {"ic": "gauge", "t": "Vigilancia", "deco": true}, {"ic": "eye", "t": "Nube", "deco": true}, {"ic": "list", "t": "Controles", "deco": true}, {"ic": "settings", "t": "Proveedores", "deco": true}, {"ic": "key", "t": "Cumplimiento", "deco": true}]</script></div></div>
+<div class="botbar-wrap fx d4"><div class="botbar">
+<span class="botbar__orb" aria-hidden="true"><svg viewBox="0 0 44 50"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#0A192D" stroke="#21D4E8" stroke-width="2"/></svg><span class="botbar__eyes"><i></i><i></i></span><span class="botbar__on"></span></span>
+<span class="botbar__txt"><strong>HexaBot · asistente de HexaSec</strong><span aria-live="polite"><span data-typed>Hola, soy HexaBot. Bienvenido a HexaSec.</span><span class="caret" aria-hidden="true"></span></span></span>
+<button class="btn2 btn2--dark btn2--sm" type="button" data-open-bot>Hablar con HexaBot</button>
+</div></div>
+<div class="norms"><div class="wrap norms__in"><small>AUDITAMOS Y TE PREPARAMOS BAJO</small><div class="norms__list"><span>ISO/IEC 27001</span><span>ISO/IEC 42001</span><span>ISO 9001</span><span>Ley 1581 de 2012</span></div></div></div>
 </section>
-<section class="section" id="servicios">
-<div class="container">
-<h2 data-reveal="">Servicios</h2>
-<p class="muted" data-reveal="">Servicios claros, entregables definidos y enfoque práctico en reducción de riesgo.</p>
-<div class="grid">
-<article class="service service--featured" data-reveal="" style="--reveal-delay:0ms"><div aria-hidden="true" class="service__icon service__icon--shield-check"></div><div class="service__category">AUDITORÍA Y CUMPLIMIENTO</div>
-<h3>Auditoría de ciberseguridad</h3>
-<p>Revisión de controles, configuraciones, accesos y buenas prácticas de seguridad.</p>
-<ul>
-<li>Evaluación basada en riesgo</li>
-<li>Recomendaciones priorizadas</li>
-<li>Plan de remediación</li>
-</ul>
-<a class="service__link" href="/auditoria-ciberseguridad/">Conocer el servicio <span aria-hidden="true">→</span></a></article>
-<article class="service" data-reveal="" style="--reveal-delay:80ms"><div aria-hidden="true" class="service__icon service__icon--radar"></div><div class="service__category">EVALUACIÓN TÉCNICA</div>
-<h3>Análisis de vulnerabilidades</h3>
-<p>Identificación y priorización de debilidades técnicas sobre el alcance acordado.</p>
-<ul>
-<li>Hallazgos claros</li>
-<li>Severidad e impacto</li>
-<li>Guía de remediación</li>
-</ul>
-<a class="service__link" href="/analisis-vulnerabilidades/">Conocer el servicio <span aria-hidden="true">→</span></a></article>
-<article class="service" data-reveal="" style="--reveal-delay:160ms"><div aria-hidden="true" class="service__icon service__icon--certificate"></div><div class="service__category">PREPARACIÓN Y MEJORA</div>
-<h3>Preparación ISO/IEC 27001</h3>
-<p>Ruta práctica para fortalecer tu SGSI y avanzar hacia ISO/IEC 27001.</p>
-<ul>
-<li>Diagnóstico GAP</li>
-<li>Políticas mínimas</li>
-<li>Plan de implementación</li>
-</ul>
-<a class="service__link" href="/consultoria-iso-27001/">Conocer el servicio <span aria-hidden="true">→</span></a></article>
-<article class="service" data-reveal="" style="--reveal-delay:240ms"><div aria-hidden="true" class="service__icon service__icon--users"></div><div class="service__category">CAPACIDADES Y CULTURA</div>
-<h3>Capacitación y asesoría</h3>
-<p>Sesiones para equipos técnicos, operativos y directivos.</p>
-<ul>
-<li>Concientización</li>
-<li>Buenas prácticas</li>
-<li>Respuesta a incidentes</li>
-</ul>
-<a class="service__link" href="#contacto">Solicitar información <span aria-hidden="true">→</span></a></article>
+
+<section class="sec" id="servicios"><div class="wrap">
+<div class="sec__head"><div><span class="kicker">Lo que hacemos</span><h2>Servicios</h2><p class="sec__lead">Entregables definidos y un enfoque práctico en reducir el riesgo.</p></div><a class="btn2 btn2--dark" href="#contacto">Hablar con un especialista</a></div>
+<div class="svcbox"><div data-panal data-theme="light" data-layout="side" data-cell="140" data-height="500" data-label="Panal de servicios: ciberseguridad y normas ISO"><script type="application/json">[{"ic": "logo", "k": "LO QUE HACEMOS", "t": "Seis servicios, dos líneas", "st": "Servicios", "sk": "HEXASEC", "d": "Ciberseguridad y normas ISO. Arrastra el panal o usa las flechas para conocer cada servicio.", "l": "Hablar con un especialista", "href": "#contacto"}, {"ic": "shield", "k": "CIBERSEGURIDAD", "sk": "CIBER", "t": "Auditoría de ciberseguridad", "st": "Auditoría", "d": "Revisión de controles, configuraciones, accesos y buenas prácticas.", "b": ["Evaluación basada en riesgo", "Recomendaciones priorizadas", "Plan de remediación"], "l": "Conocer el servicio", "href": "/auditoria-ciberseguridad/"}, {"ic": "search", "k": "CIBERSEGURIDAD", "sk": "CIBER", "t": "Análisis de vulnerabilidades", "st": "Vulnerabilidades", "d": "Identificamos debilidades técnicas sobre el alcance acordado.", "b": ["Severidad e impacto de cada hallazgo", "Guía de remediación", "Alcance definido contigo"], "l": "Conocer el servicio", "href": "/analisis-vulnerabilidades/"}, {"ic": "people", "k": "CIBERSEGURIDAD", "sk": "CIBER", "t": "Capacitación y asesoría", "st": "Capacitación", "d": "Sesiones para equipos técnicos, operativos y directivos.", "b": ["Concientización y buenas prácticas", "Prevención de phishing", "Respuesta a incidentes"], "l": "Solicitar información", "href": "#contacto"}, {"ic": "doc", "k": "NORMAS ISO", "sk": "ISO", "t": "ISO/IEC 27001 · Seguridad de la información", "st": "ISO/IEC 27001", "d": "Diagnóstico GAP, políticas mínimas y plan de implementación del SGSI.", "b": ["Auditoría interna (cl. 9.2)", "Preparación para la certificación", "Acompañamiento en la auditoría externa"], "l": "Conocer el servicio", "href": "/consultoria-iso-27001/"}, {"ic": "chip", "k": "NORMAS ISO · NUEVO", "sk": "NUEVO", "t": "ISO/IEC 42001 · Inteligencia artificial", "st": "ISO/IEC 42001", "d": "Sistema de gestión de IA: gobierno, riesgos e impacto del uso de la IA.", "b": ["Auditoría interna (cl. 9.2)", "Preparación para la certificación", "Acompañamiento en la auditoría externa"], "l": "Conocer el servicio", "href": "/auditoria-iso-42001/"}, {"ic": "badge", "k": "NORMAS ISO · NUEVO", "sk": "NUEVO", "t": "ISO 9001 · Gestión de calidad", "st": "ISO 9001", "d": "Sistema de gestión de calidad, integrable con tu SGSI.", "b": ["Auditoría interna (cl. 9.2)", "Preparación para la certificación", "Acompañamiento en la auditoría externa"], "l": "Conocer el servicio", "href": "/auditoria-iso-9001/"}]</script></div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap why">
+<div class="why__art dots" role="img" aria-label="Ilustración de un informe de auditoría interna con controles revisados">
+<div class="report"><div style="display:flex;align-items:center;gap:10px"><svg width="26" height="30" viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#0A192D"/><path d="M15 15v20M29 15v20M15 25h14" stroke="#FFFFFF" stroke-width="4"/></svg><span style="display:flex;flex-direction:column"><strong style="font-family:var(--display);font-size:15px;color:#0A192D">Informe de auditoría interna</strong><span style="font-size:12px;color:#667085">Cláusula 9.2 · Sistema de gestión</span></span></div>
+<div style="height:1px;background:#EAECF0"></div>
+<div class="report__row"><span>Control de accesos</span><span class="st-ok">Conforme</span></div><div class="report__row"><span>Copias de seguridad</span><span class="st-ok">Conforme</span></div><div class="report__row"><span>Gestión de proveedores</span><span class="st-obs">Observación</span></div>
+<div style="display:flex;gap:6px"><span style="flex:3;height:6px;border-radius:3px;background:#21B8D0"></span><span style="flex:1;height:6px;border-radius:3px;background:#FDBA74"></span></div></div>
+<div class="chip-cert"><span style="display:flex;width:34px;height:34px;border-radius:10px;background:#EEF4FB;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1366B8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span style="display:flex;flex-direction:column"><strong style="font-size:13px;color:#0A192D">Lista para certificación</strong><span style="font-size:12px;color:#667085">Evidencias completas</span></span></div>
+<div class="chips"><span>ISO/IEC 27001</span><span>ISO/IEC 42001</span><span>ISO 9001</span></div>
 </div>
+<div class="why__copy"><span class="kicker">¿Por qué HexaSec?</span><h2>Un equipo auditor cercano, que habla claro</h2>
+<div class="why__list"><div><strong>Independencia y rigor</strong><span>Auditores con experiencia en ISO/IEC 27001 y evidencia trazable en cada hallazgo.</span></div><div><strong>Sin tecnicismos innecesarios</strong><span>Informes que entienden tanto el área técnica como la gerencia.</span></div><div><strong>A la medida de tu empresa</strong><span>Alcances realistas para pymes y empresas en crecimiento.</span></div></div></div>
+</div></section>
+
+<section class="sec sec--soft" id="iso"><div class="wrap">
+<div class="route-top"><div style="flex:1 1 560px;display:flex;flex-direction:column;gap:18px"><span class="kicker">Nuestra especialidad</span><h2>Del plan de auditoría a la certificación, a tu lado en cada paso</h2><p class="sec__lead" style="font-size:18px">Realizamos la auditoría interna que exige la cláusula 9.2, con independencia y evidencia trazable, y acompañamos a tu equipo hasta la auditoría del ente certificador. Si tienes varios sistemas, los auditamos de forma integrada.</p></div>
+<div class="route-top__norms"><small>APLICA PARA</small><div class="normtags"><span><i style="background:#0A192D"></i>ISO/IEC 27001</span><span><i style="background:#1366B8"></i>ISO/IEC 42001</span><span><i style="background:#21B8D0"></i>ISO 9001</span></div><a class="btn2 btn2--primary" href="#contacto" style="align-self:flex-start">Planear mi auditoría interna</a></div></div>
+<div class="route"><div class="route__grid" role="img" aria-label="Ruta de 5 pasos: planeación, auditoría interna, informe, cierre de brechas y certificación">
+<div class="route__brace" style="grid-column:1/4;color:#0A192D">AUDITORÍA INTERNA · LA REALIZA HEXASEC<i style="border-color:#0A192D"></i></div>
+<div class="route__brace" style="grid-column:4/6;color:#0A6B7A">TU EQUIPO + ACOMPAÑAMIENTO HEXASEC<i style="border-color:#21B8D0"></i></div>
+<div class="route__track"></div>
+<div class="route__node" style="grid-column:1;color:#21D4E8"><svg viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#0A192D" stroke="#fff" stroke-width="2"/></svg><span>1</span></div><div class="route__node" style="grid-column:2;color:#21D4E8"><svg viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#0A192D" stroke="#fff" stroke-width="2"/></svg><span>2</span></div><div class="route__node" style="grid-column:3;color:#21D4E8"><svg viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#0A192D" stroke="#fff" stroke-width="2"/></svg><span>3</span></div><div class="route__node" style="grid-column:4;color:#FFFFFF"><svg viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#1366B8" stroke="#fff" stroke-width="2"/></svg><span>4</span></div><div class="route__node" style="grid-column:5;color:#06101E"><svg viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="#21D4E8" stroke="#fff" stroke-width="2"/></svg><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#06101E" stroke-width="2.6" aria-hidden="true" style="position:relative;width:28px;height:28px"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></div>
+<div class="route__step" style="grid-column:1"><strong>Planeación</strong><span>Programa, alcance, criterios y muestreo de controles.</span></div><div class="route__step" style="grid-column:2"><em>Cl. 9.2</em><strong>Auditoría interna</strong><span>Entrevistas, evidencias y verificación de controles en la operación.</span></div><div class="route__step" style="grid-column:3"><strong>Informe</strong><span>Hallazgos y no conformidades, priorizados y con evidencia.</span></div><div class="route__step" style="grid-column:4"><em>Cl. 9.3 · 10.2</em><strong>Cierre de brechas</strong><span>Acciones correctivas y revisión por la dirección.</span></div><div class="route__step" style="grid-column:5"><strong>Certificación</strong><span>Te acompañamos durante la auditoría del ente certificador.</span></div>
+</div></div>
+</div></section>
+
+<section class="sec" id="diagnostico"><div class="wrap"><div class="gapband dots">
+<div class="gapband__top">
+<div class="gapband__copy"><span class="livepill"><i></i>Diagnóstico GAP gratuito</span>
+<h2>¿Qué tan protegida está tu empresa? <span>Descúbrelo en 5 minutos.</span></h2>
+<p style="margin:0;font-size:18px">Evalúa 12 controles clave de seguridad con una escala de madurez y obtén un resultado inmediato, con las brechas que debes atender primero.</p>
+<div class="gsteps"><div><b>1</b><span><strong>Responde</strong><small>12 preguntas</small></span></div><div><b>2</b><span><strong>Obtén tu puntaje</strong><small>De 0 a 100</small></span></div><div><b>3</b><span><strong>Prioriza</strong><small>Tus brechas principales</small></span></div></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px"><a class="btn2 btn2--cyan btn2--lg" href="#diagnostico" id="openGapModalBtn2">Iniciar diagnóstico gratis →</a><span style="font-size:14px;color:#AFC0D6">Sin registro obligatorio · Resultado inmediato</span></div>
 </div>
-</section>
-<section class="section section--dark" id="metodo">
-<div class="container">
-<h2 data-reveal="">Método de trabajo</h2>
-<p class="muted" data-reveal="">Un camino simple: alcance, evaluación, reporte y acompañamiento.</p>
-<div class="steps" data-reveal="">
-<div class="step" data-reveal="">
-<div class="step__num">1</div>
-<div>
-<div class="step__verb">DEFINIMOS</div><h3>Alcance</h3>
-<p>Definimos qué se evalúa, criterios, límites y evidencias requeridas.</p>
+<div class="gapband__preview" aria-hidden="true">
+<div class="qcard"><div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#667085"><span>Pregunta 12 de 12</span><span>Backups</span></div><div style="height:6px;border-radius:3px;background:#21B8D0"></div><strong style="font-size:15px;color:#0A192D">¿Se aplican backups 3-2-1, cifrados, con acceso restringido y pruebas de restauración periódicas?</strong><div class="qcard__opts"><span>0%</span><span>20%</span><span>40%</span><span class="on">60%</span><span>80%</span><span>100%</span></div></div>
+<div class="rcard"><svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Gráfico radar de ejemplo con los 12 controles evaluados"><polygon points="110.0,88.0 121.0,90.9 129.1,99.0 132.0,110.0 129.1,121.0 121.0,129.1 110.0,132.0 99.0,129.1 90.9,121.0 88.0,110.0 90.9,99.0 99.0,90.9" fill="none" stroke="rgba(255,255,255,.12)"/><polygon points="110.0,66.0 132.0,71.9 148.1,88.0 154.0,110.0 148.1,132.0 132.0,148.1 110.0,154.0 88.0,148.1 71.9,132.0 66.0,110.0 71.9,88.0 88.0,71.9" fill="none" stroke="rgba(255,255,255,.12)"/><polygon points="110.0,44.0 143.0,52.8 167.2,77.0 176.0,110.0 167.2,143.0 143.0,167.2 110.0,176.0 77.0,167.2 52.8,143.0 44.0,110.0 52.8,77.0 77.0,52.8" fill="none" stroke="rgba(255,255,255,.12)"/><polygon points="110.0,22.0 154.0,33.8 186.2,66.0 198.0,110.0 186.2,154.0 154.0,186.2 110.0,198.0 66.0,186.2 33.8,154.0 22.0,110.0 33.8,66.0 66.0,33.8" fill="none" stroke="rgba(255,255,255,.12)"/><line x1="110" y1="110" x2="110.0" y2="22.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="154.0" y2="33.8" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="186.2" y2="66.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="198.0" y2="110.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="186.2" y2="154.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="154.0" y2="186.2" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="110.0" y2="198.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="66.0" y2="186.2" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="33.8" y2="154.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="22.0" y2="110.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="33.8" y2="66.0" stroke="rgba(255,255,255,.10)"/><line x1="110" y1="110" x2="66.0" y2="33.8" stroke="rgba(255,255,255,.10)"/><polygon points="110.0,39.6 136.4,64.3 140.5,92.4 162.8,110.0 171.0,145.2 127.6,140.5 110.0,127.6 83.6,155.7 49.0,145.2 74.8,110.0 64.3,83.6 83.6,64.3" fill="rgba(33,212,232,.22)" stroke="#21D4E8" stroke-width="2"/><circle cx="110.0" cy="39.6" r="3" fill="#21D4E8"/><circle cx="136.4" cy="64.3" r="3" fill="#21D4E8"/><circle cx="140.5" cy="92.4" r="3" fill="#FDBA74"/><circle cx="162.8" cy="110.0" r="3" fill="#21D4E8"/><circle cx="171.0" cy="145.2" r="3" fill="#21D4E8"/><circle cx="127.6" cy="140.5" r="3" fill="#FDBA74"/><circle cx="110.0" cy="127.6" r="3" fill="#FDBA74"/><circle cx="83.6" cy="155.7" r="3" fill="#21D4E8"/><circle cx="49.0" cy="145.2" r="3" fill="#21D4E8"/><circle cx="74.8" cy="110.0" r="3" fill="#FDBA74"/><circle cx="64.3" cy="83.6" r="3" fill="#21D4E8"/><circle cx="83.6" cy="64.3" r="3" fill="#21D4E8"/></svg><div style="display:flex;flex-direction:column;gap:8px;line-height:1.3;min-width:140px"><span style="font-size:12px;font-weight:600;letter-spacing:.06em;color:#AFC0D6">RESULTADO DE EJEMPLO</span><span style="font-family:var(--display);font-size:40px;font-weight:700;color:#fff">57<span style="font-size:16px;color:#AFC0D6"> / 100</span></span><span style="font-size:13px;color:#FDBA74">● Continuidad TIC</span><span style="font-size:13px;color:#FDBA74">● Inventario de activos</span><span style="font-size:13px;color:#FDBA74">● Seguridad en nube</span></div></div>
+</div></div>
+<div class="gapband__ctrl"><div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;letter-spacing:.08em;color:#9FE7F1">LOS 12 CONTROLES QUE EVALUAMOS</span><strong style="font-family:var(--display);font-size:26px;color:#fff">Explora qué revisa el diagnóstico</strong></div>
+<div data-panal data-theme="dark" data-layout="side" data-cell="116" data-height="440" data-label="Panal con los 12 controles del diagnóstico GAP"><script type="application/json">[{"ic": "gauge", "k": "DIAGNÓSTICO GAP", "sk": "GAP", "t": "12 controles", "d": "Controles clave del Anexo A de ISO/IEC 27001:2022. Para cada uno eliges tu nivel de madurez de 0% a 100%.", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "file", "k": "CONTROL A.5.1", "sk": "A.5.1", "t": "Políticas de seguridad de la información", "st": "Políticas", "d": "¿Existen políticas aprobadas y comunicadas sobre accesos, backups, incidentes, uso aceptable y protección de la información?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "user", "k": "CONTROL A.5.2", "sk": "A.5.2", "t": "Roles y responsabilidades", "st": "Roles", "d": "¿Están definidos los responsables de seguridad, TI, dueños de activos, aprobadores y funciones críticas?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "box", "k": "CONTROL A.5.9", "sk": "A.5.9", "t": "Inventario de activos", "st": "Activos", "d": "¿La organización mantiene un inventario actualizado de equipos, aplicaciones, servicios, datos y responsables?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "key", "k": "CONTROL A.5.15", "sk": "A.5.15", "t": "Control de acceso", "st": "Accesos", "d": "¿Los accesos se asignan por rol, bajo mínimo privilegio, con revisión periódica y retiro oportuno?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "lock", "k": "CONTROL A.5.17", "sk": "A.5.17", "t": "Autenticación", "st": "Autenticación", "d": "¿Se aplican controles de autenticación como MFA, políticas de contraseñas, gestión de credenciales y control de cuentas compartidas?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "cloud", "k": "CONTROL A.5.23", "sk": "A.5.23", "t": "Seguridad en nube", "st": "Nube", "d": "Si usan servicios cloud, ¿existen permisos controlados, configuraciones seguras, registros y revisiones periódicas?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "refresh", "k": "CONTROL A.5.30", "sk": "A.5.30", "t": "Continuidad TIC", "st": "Continuidad", "d": "¿La organización tiene RTO/RPO definidos, plan de continuidad y pruebas de contingencia al menos una vez al año?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "people", "k": "CONTROL A.6.3", "sk": "A.6.3", "t": "Concienciación", "st": "Concienciación", "d": "¿Se realizan capacitaciones periódicas sobre phishing, manejo de datos, buenas prácticas y respuesta a incidentes?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "bug", "k": "CONTROL A.8.7", "sk": "A.8.7", "t": "Anti-malware / EDR", "st": "Anti-malware", "d": "¿Los equipos cuentan con protección anti-malware o EDR actualizada y políticas de ejecución o descarga controladas?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "search", "k": "CONTROL A.8.8", "sk": "A.8.8", "t": "Gestión de vulnerabilidades", "st": "Vulnerabilidades", "d": "¿Se realizan escaneos periódicos, priorización de vulnerabilidades y remediación con tiempos definidos?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "settings", "k": "CONTROL A.8.9", "sk": "A.8.9", "t": "Configuración segura", "st": "Configuración", "d": "¿Existen líneas base de configuración segura, hardening y control de cambios para sistemas, servidores y red?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}, {"ic": "server", "k": "CONTROL A.8.13", "sk": "A.8.13", "t": "Backups", "st": "Backups", "d": "¿Se aplican backups 3-2-1, cifrados, con acceso restringido y pruebas de restauración periódicas?", "l": "Iniciar diagnóstico", "href": "#diagnostico", "gap": true}]</script></div></div>
+</div></div></section>
+
+<section class="sec" style="padding-top:0" id="blog"><div class="wrap">
+<div class="sec__head"><div><span class="kicker">Blog</span><h2>Aprende sobre normas ISO y ciberseguridad</h2></div><a href="/blog/" style="font-weight:600">Ver todos los artículos →</a></div>
+<div class="posts">
+<article class="post"><div class="post__cover dots" style="background-color:#0A192D"><svg class="bg" viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="none" stroke="#21D4E8" stroke-width=".9"/><path d="M22 9 36 17v16L22 41 8 33V17z" fill="#21D4E8" fill-opacity=".12" stroke="#21D4E8" stroke-width=".6"/></svg><span class="post__k" style="color:#9FE7F1">ISO/IEC</span><span class="post__n"><b style="color:#21D4E8">27001</b><small style="color:#9FE7F1">Seguridad de la información</small></span></div><div class="post__body"><span class="post__tag">ISO/IEC 27001</span><h3><a href="/blog/clausula-9-2-auditoria-interna/">Qué exige la cláusula 9.2 y cómo prepararte para tu auditoría interna</a></h3><div class="post__foot"><span>Equipo HexaSec · 6 min</span></div></div></article>
+<article class="post"><div class="post__cover dots" style="background-color:#1366B8"><svg class="bg" viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="none" stroke="#FFFFFF" stroke-width=".9"/><path d="M22 9 36 17v16L22 41 8 33V17z" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-width=".6"/></svg><span class="post__k" style="color:#DCEBFA">ISO/IEC</span><span class="post__n"><b style="color:#FFFFFF">42001</b><small style="color:#DCEBFA">Inteligencia artificial</small></span></div><div class="post__body"><span class="post__tag">ISO/IEC 42001</span><h3>ISO/IEC 42001: qué es y qué empresas en Colombia deberían considerarla</h3><div class="post__foot"><span>Equipo HexaSec · 5 min</span><span class="post__soon">Próximamente</span></div></div></article>
+<article class="post"><div class="post__cover dots" style="background-color:#DDF6FA"><svg class="bg" viewBox="0 0 44 50" aria-hidden="true"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="none" stroke="#1366B8" stroke-width=".9"/><path d="M22 9 36 17v16L22 41 8 33V17z" fill="#1366B8" fill-opacity=".12" stroke="#1366B8" stroke-width=".6"/></svg><span class="post__k" style="color:#0A4C8C">SISTEMAS INTEGRADOS</span><span class="post__n"><b style="color:#0A192D">9001 + 27001</b><small style="color:#0A4C8C">Calidad y seguridad</small></span></div><div class="post__body"><span class="post__tag">Sistemas integrados</span><h3>Cómo integrar ISO 9001 e ISO/IEC 27001 en una sola auditoría interna</h3><div class="post__foot"><span>Equipo HexaSec · 7 min</span><span class="post__soon">Próximamente</span></div></div></article>
+</div></div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Recursos gratuitos"><div class="wrap">
+<div class="sec__head"><div><span class="kicker">Descarga gratis</span><h2>Recursos para preparar tu certificación</h2></div></div>
+<div class="res">
+<article class="res__card res__card--light"><div class="res__doc" aria-hidden="true"><div style="transform:rotate(-8deg) translate(-12px,8px);background:#1366B8;opacity:.35"></div><div class="dots" style="transform:rotate(-3deg);background-color:#0A192D;box-shadow:0 20px 40px rgba(10,25,45,.35);padding:16px;display:flex;flex-direction:column;gap:8px;overflow:hidden"><svg width="22" height="25" viewBox="0 0 44 50"><path d="M22 1 43 13v24L22 49 1 37V13z" fill="none" stroke="#21D4E8" stroke-width="4"/><path d="M15 15v20M29 15v20M15 25h14" stroke="#FFFFFF" stroke-width="4"/></svg><span style="margin-top:18px;font-family:var(--display);font-size:15px;font-weight:700;line-height:1.15;color:#fff">Portafolio de servicios</span><span style="font-size:10px;color:#21D4E8;font-weight:600">HexaSec S.A.S.</span></div></div>
+<div class="res__txt"><span class="res__badge" style="background:#fff;color:#0A4C8C">PDF</span><h3>Portafolio de servicios</h3><p style="margin:0;color:#475467">Todos nuestros servicios, entregables y forma de trabajo en un solo documento.</p><a class="btn2 btn2--dark btn2--sm" style="align-self:flex-start" href="/portafolio/portafolio-hexasec-sas.pdf" download>Descargar portafolio</a></div></article>
+<article class="res__card res__card--dark"><div class="res__doc" aria-hidden="true"><div style="transform:rotate(7deg) translate(12px,8px);background:#21D4E8;opacity:.35"></div><div style="transform:rotate(2deg);background:#fff;padding:14px;display:flex;flex-direction:column;gap:7px;box-shadow:0 20px 40px rgba(10,25,45,.18)"><span style="font-family:var(--display);font-size:13px;font-weight:700;color:#0A192D">Auditoría interna · Cl. 9.2</span><span style="height:3px;width:40px;border-radius:2px;background:#21B8D0"></span><span style="font-size:10px;color:#344054">☑ Programa</span><span style="font-size:10px;color:#344054">☑ Criterios</span><span style="font-size:10px;color:#344054">☑ Independencia</span><span style="font-size:10px;color:#344054">☐ Evidencias</span><span style="font-size:10px;color:#344054">☐ Informe</span></div></div>
+<div class="res__txt"><span class="res__badge" style="background:rgba(33,212,232,.14);color:#9FE7F1">GUÍA</span><h3>Auditoría interna 9.2, punto por punto</h3><p style="margin:0">Lo que exige la norma, los errores frecuentes y cómo prepararte antes de la certificación.</p><a class="btn2 btn2--cyan btn2--sm" style="align-self:flex-start" href="/blog/clausula-9-2-auditoria-interna/">Leer la guía</a></div></article>
+</div></div></section>
+
+<section class="sec sec--soft" id="contacto"><div class="wrap"><div class="ct">
+<div class="ct__side dots">
+<span class="livepill"><i style="background:#4ADE80"></i>Respondemos en 1 día hábil</span>
+<h2>Hablemos de tu necesidad</h2>
+<p style="margin:0;font-size:17px">Sede en Bogotá, con atención a empresas en toda Colombia.</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<a class="ct__m" href="mailto:admin@hexasecsas.com"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#21D4E8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Correo</small><strong>admin@hexasecsas.com</strong></span></a>
+<a class="ct__m" href="https://wa.me/573150643201" rel="noopener" target="_blank"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#21D4E8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span><span><small>WhatsApp</small><strong>+57 315 064 3201</strong></span></a>
+<span class="ct__m"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#21D4E8" stroke-width="1.8" aria-hidden="true" style="width:20px;height:20px"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Sede</small><strong>Bogotá D.C., Colombia</strong></span></span>
 </div>
+<div class="ct__next"><small>¿QUÉ PASA DESPUÉS?</small><div><b>1</b>Te contactamos en un día hábil</div><div><b>2</b>Entendemos tu alcance y tus normas</div><div><b>3</b>Recibes una propuesta clara</div></div>
 </div>
-<div class="step" data-reveal="">
-<div class="step__num">2</div>
-<div>
-<div class="step__verb">EVALUAMOS</div><h3>Evaluación</h3>
-<p>Revisamos controles, riesgos, configuraciones y prácticas actuales.</p>
-</div>
-</div>
-<div class="step" data-reveal="">
-<div class="step__num">3</div>
-<div>
-<div class="step__verb">PRIORIZAMOS</div><h3>Reporte</h3>
-<p>Entregamos hallazgos, prioridades y plan de mejora accionable.</p>
-</div>
-</div>
-<div class="step" data-reveal="">
-<div class="step__num">4</div>
-<div>
-<div class="step__verb">ACOMPAÑAMOS</div><h3>Acompañamiento</h3>
-<p>Apoyamos la implementación para reducir riesgo y fortalecer cumplimiento.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="section" id="diagnostico"><div class="container"><div class="gap-banner" data-reveal=""><div><span class="eyebrow">DIAGNÓSTICO GRATUITO</span><h2>Conoce tu nivel de madurez en menos de 5 minutos</h2><p>Responde 12 controles clave y recibe un puntaje inmediato, brechas principales y una orientación inicial.</p><div class="gap-banner__meta"><span>12 preguntas</span><span>Resultado inmediato</span><span>Sin registro obligatorio</span></div></div><div class="gap-banner__action"><div class="holo-radar" aria-hidden="true"><i></i><b></b><span></span></div><div class="mini-score"><span>Vista de resultado</span><strong>0–100</strong><small>Madurez preliminar</small></div><button class="btn btn--accent btn--motion" id="openGapModalBtn2" type="button">Iniciar diagnóstico</button><a class="text-link" href="./gap/index.html">Abrir experiencia completa →</a></div></div></div></section>
-<section class="section section--dark" id="cobertura"><div class="container"><span class="eyebrow">COBERTURA NACIONAL</span><h2>Tu empresa puede contar con HexaSec desde otras ciudades.</h2><p>Nuestra sede está en Bogotá y atendemos organizaciones en Colombia. Si tu empresa está en Medellín, Cali, Ibagué u otra ciudad, definimos contigo el alcance, la modalidad de atención y las condiciones de ejecución.</p><a class="btn" href="/cobertura/">Conocer nuestra cobertura</a></div></section>
-<section class="section" id="contacto">
-<div class="container">
-<h2 data-reveal="">Contacto</h2>
-<p class="muted" data-reveal="">Solicita el informe completo, una propuesta de auditoría o una asesoría.</p>
-<div class="contact">
-<div class="contact__info" data-reveal="">
-<div class="info-box" data-reveal="">
-<h3>Correo</h3>
-<p><a href="mailto:admin@hexasecsas.com">admin@hexasecsas.com</a></p>
-</div>
-<div class="info-box" data-reveal="">
-<h3>Sede y cobertura</h3>
-<p>Sede en Bogotá D.C. Atención a empresas en Colombia, según alcance y modalidad acordados.</p>
-</div>
-<div class="info-box" data-reveal="">
-<h3>Enfoque</h3>
-<p>Ciberseguridad • Auditoría • ISO/IEC 27001</p>
-</div>
-</div>
-<form action="https://formspree.io/f/xyezodoz" accept-charset="UTF-8" autocomplete="on" class="form" data-reveal="" id="contactForm" method="POST">
-<div class="form__intro"><span class="eyebrow">HABLEMOS DE TU NECESIDAD</span><h3>Solicita una evaluación</h3><p>Te responderemos en un plazo estimado de un día hábil.</p></div><label>Empresa<input maxlength="120" name="company_name" placeholder="Nombre de la organización" type="text"/></label><label>Nombre
-            <input maxlength="80" name="name" required="" type="text"/>
-</label>
-<label>Correo
-            <input maxlength="120" name="email" required="" type="email"/>
-</label><label>Servicio de interés<select name="service"><option value="">Selecciona una opción</option><option>Auditoría de ciberseguridad</option><option>Análisis de vulnerabilidades</option><option>Preparación ISO/IEC 27001</option><option>Capacitación y asesoría</option></select></label>
-<label>Ciudad de la empresa<input autocomplete="address-level2" maxlength="100" name="city" placeholder="Ej. Medellín, Cali o Ibagué" type="text"/></label>
-<input name="landing_page" type="hidden" value="/"/>
-<label>Mensaje
-            <textarea maxlength="1000" name="message" required="" rows="5"></textarea>
-</label>
-<input name="request_id" type="hidden" value=""/><input name="form_language" type="hidden" value="es"/><input name="_subject" type="hidden" value="Nueva solicitud desde el sitio web | HexaSec S.A.S."/><input name="source" type="hidden" value="https://hexasecsas.com/"/><input autocomplete="off" class="hp-field" name="_gotcha" tabindex="-1" type="text"/>
-<input id="gap_score" name="gap_score" type="hidden"/>
-<input id="gap_top_gaps" name="gap_top_gaps" type="hidden"/>
-<input id="gap_answers" name="gap_answers" type="hidden"/>
-<label class="humanRow">
-<input id="humanCheck" required="" type="checkbox"/>
-            Confirmo que soy humano
-          </label>
-<button class="btn btn--motion" type="submit">Enviar mensaje</button>
-<p aria-live="polite" class="small muted" id="formStatus">El estado del envío aparecerá aquí. También puedes contactarnos por correo.</p>
+<form class="ct__form" id="contactForm" action="https://formspree.io/f/xyezodoz" method="POST" accept-charset="UTF-8" autocomplete="on">
+<div class="full" style="display:flex;flex-direction:column;gap:4px"><strong style="font-family:var(--display);font-size:24px;color:#0A192D">Solicita tu evaluación</strong><span style="font-size:15px;color:#667085">Cuéntanos qué necesitas y te preparamos una propuesta.</span></div>
+<label>Nombre<input name="name" type="text" maxlength="80" required autocomplete="name" placeholder="Tu nombre"></label>
+<label>Empresa<input name="company_name" type="text" maxlength="120" autocomplete="organization" placeholder="Nombre de la organización"></label>
+<label>Correo<input name="email" type="email" maxlength="120" required autocomplete="email" placeholder="tu@empresa.com"></label>
+<label>Servicio<select name="service"><option value="">Selecciona una opción</option><option>Auditoría interna ISO/IEC 27001</option><option>ISO/IEC 42001 · Inteligencia artificial</option><option>ISO 9001 · Gestión de calidad</option><option>Auditoría de ciberseguridad</option><option>Análisis de vulnerabilidades</option><option>Capacitación y asesoría</option><option value="Preparación ISO/IEC 27001">Preparación ISO/IEC 27001</option></select></label>
+<label class="full">Ciudad de la empresa<input name="city" type="text" maxlength="100" autocomplete="address-level2" placeholder="Ej. Bogotá, Medellín, Cali"></label>
+<label class="full">Mensaje<textarea name="message" rows="4" maxlength="1000" required placeholder="Ej.: Necesitamos la auditoría interna antes de la certificación en marzo."></textarea></label>
+<label class="full consent"><input type="checkbox" name="data_consent" value="Autoriza el tratamiento de datos (Ley 1581 de 2012)" required><span>Autorizo a HexaSec S.A.S. el tratamiento de mis datos personales según su <a href="/politica-de-datos/">Política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+<input name="landing_page" type="hidden" value="/"><input name="request_id" type="hidden" value=""><input name="form_language" type="hidden" value="es"><input name="_subject" type="hidden" value="Nueva solicitud desde el sitio web | HexaSec S.A.S."><input name="source" type="hidden" value="https://hexasecsas.com/">
+<input class="hp-field" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input id="gap_score" name="gap_score" type="hidden"><input id="gap_top_gaps" name="gap_top_gaps" type="hidden"><input id="gap_answers" name="gap_answers" type="hidden">
+<div class="cf-turnstile full" data-sitekey="0x4AAAAAAG7LUG6xTc6zWJn9" data-language="es" data-theme="light" data-size="flexible"></div>
+<button class="btn2 btn2--primary full" type="submit">Enviar solicitud →</button>
+<p class="ct__note full" id="formStatus" aria-live="polite"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#667085" stroke-width="1.8" aria-hidden="true" style="width:15px;height:15px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Tus datos se tratan con confidencialidad.</p>
 </form>
-</div>
-</div>
-</section>
+</div></div></section>
 </main>
-<footer class="footer"><div class="container footer__grid"><div class="footer__brand"><div class="brand brand--footer"><img alt="" class="brand__logo" src="./img/H.png"/><div><strong>HexaSec S.A.S.</strong><p>Ciberseguridad, auditoría y cumplimiento con enfoque práctico y basado en riesgo.</p></div></div></div><div><h3>Servicios</h3><a href="/auditoria-ciberseguridad/">Auditoría</a><a href="/analisis-vulnerabilidades/">Vulnerabilidades</a><a href="/consultoria-iso-27001/">ISO/IEC 27001</a></div><div><h3>Recursos</h3><a href="./gap/index.html">Diagnóstico GAP</a><a href="#metodo">Metodología</a></div><div><h3>Contacto</h3><a href="mailto:admin@hexasecsas.com">admin@hexasecsas.com</a><span>Bogotá D.C., Colombia</span><a href="./en/index.html">English version</a></div></div><div class="container footer__bottom"><span class="footer__legal">© <span id="year"></span> HexaSec S.A.S. · Bogotá D.C., Colombia · Todos los derechos reservados.</span></div></footer>
+
+<footer class="ftr"><div class="wrap">
+<div class="ftr__in">
+<div class="ftr__brand"><img src="/img/hexasec-logo-horizontal-blanco.png" alt="HexaSec" width="135" height="44"><span style="max-width:300px">Ciberseguridad, auditoría y cumplimiento con enfoque práctico y basado en riesgo.</span></div>
+<div class="ftr__col"><strong>Servicios</strong><a href="/auditoria-ciberseguridad/">Auditoría</a><a href="/analisis-vulnerabilidades/">Vulnerabilidades</a><a href="/consultoria-iso-27001/">ISO/IEC 27001</a><a href="/auditoria-iso-42001/">ISO/IEC 42001</a><a href="/auditoria-iso-9001/">ISO 9001</a></div>
+<div class="ftr__col"><strong>Recursos</strong><a href="/gap/">Diagnóstico GAP</a><a href="/blog/">Blog</a><a href="/cobertura/">Cobertura</a><a href="/en/">English</a></div>
+<div class="ftr__col"><strong>Legal</strong><a href="/politica-de-datos/">Tratamiento de datos</a><a href="/divulgacion-responsable/">Divulgación responsable</a></div>
+</div>
+<div class="ftr__legal">© <span id="year">2027</span> HexaSec S.A.S. · NIT 902.037.522-5 · Calle 45F # 16-54, Bogotá D.C., Colombia</div>
+</div></footer>
+
 <div aria-hidden="true" aria-modal="true" class="modal" id="gapModal" role="dialog">
 <div class="modal__overlay" data-close="true"></div>
 <div aria-label="Diagnóstico GAP" class="modal__panel" role="document">
@@ -277,7 +214,7 @@
 </div>
 </div>
 </div>
-<script defer="" src="./js/script.js?v=gap-results1"></script>
+
 
 <!-- HexaBot Widget v24 · animated avatar -->
 <div id="hexabot-widget" data-lang="es">
@@ -306,7 +243,13 @@
     <p class="hexabot-disclaimer">HexaBot puede cometer errores. No sustituye una auditoría o evaluación profesional.</p>
   </section>
 </div>
-<script defer src="./js/hexabot.js?v=24"></script>
-<script defer src="/js/contact-form.js?v=3"></script>
-<script defer src="/js/holographic.js?v=1"></script></body>
+<script defer src="/js/hexabot.js?v=24"></script>
+
+<script defer src="/js/script.js?v=v2"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script defer src="/js/contact-form.js?v=5"></script>
+<script defer src="/js/promo.js?v=1"></script>
+<script defer src="/js/panal.js?v=2"></script>
+<script defer src="/js/home.js?v=1"></script>
+</body>
 </html>

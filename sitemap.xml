@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hexasecsas.com/</loc></url>
-  <url><loc>https://hexasecsas.com/en/index.html</loc></url>
-  <url><loc>https://hexasecsas.com/gap/index.html</loc></url>
-  <url><loc>https://hexasecsas.com/en/gap/index.html</loc></url>
+  <url><loc>https://hexasecsas.com/en/</loc></url>
+  <url><loc>https://hexasecsas.com/gap/</loc></url>
+  <url><loc>https://hexasecsas.com/en/gap/</loc></url>
   <url><loc>https://hexasecsas.com/consultoria-iso-27001/</loc></url>
   <url><loc>https://hexasecsas.com/auditoria-ciberseguridad/</loc></url>
   <url><loc>https://hexasecsas.com/analisis-vulnerabilidades/</loc></url>
   <url><loc>https://hexasecsas.com/cobertura/</loc></url>
+  <url><loc>https://hexasecsas.com/auditoria-iso-42001/</loc></url>
+  <url><loc>https://hexasecsas.com/auditoria-iso-9001/</loc></url>
+  <url><loc>https://hexasecsas.com/blog/</loc></url>
+  <url><loc>https://hexasecsas.com/blog/clausula-9-2-auditoria-interna/</loc></url>
+  <url><loc>https://hexasecsas.com/en/blog/</loc></url>
+  <url><loc>https://hexasecsas.com/en/blog/internal-audit-clause-9-2/</loc></url>
+  <url><loc>https://hexasecsas.com/politica-de-datos/</loc></url>
+  <url><loc>https://hexasecsas.com/divulgacion-responsable/</loc></url>
+  <url><loc>https://hexasecsas.com/en/data-protection-policy/</loc></url>
+  <url><loc>https://hexasecsas.com/en/responsible-disclosure/</loc></url>
 </urlset>
