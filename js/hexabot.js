@@ -22,7 +22,7 @@
   const lang = widget.dataset.lang === 'en' ? 'en' : 'es';
   const copy = lang === 'en'
     ? {
-        hello: 'Hi 👋 I’m HexaBot, HexaSec’s virtual assistant. I can guide you on cybersecurity audits, vulnerability assessments, ISO/IEC 27001:2022 and GAP diagnostics. How can I help?',
+        hello: 'Hi 👋 I’m HexaBot, HexaSec’s virtual assistant. I can guide you on cybersecurity audits, vulnerability assessments, internal audits for ISO/IEC 27001, ISO/IEC 42001 and ISO 9001, and the GAP assessment. How can I help?',
         placeholder: 'Type your message…',
         typing: 'HexaBot is typing…',
         online: 'Online',
@@ -35,7 +35,7 @@
         done: 'Ready. What else can I help with?',
       }
     : {
-        hello: 'Hola 👋 Soy HexaBot, el asistente virtual de HexaSec. Puedo orientarte sobre auditorías de ciberseguridad, análisis de vulnerabilidades, ISO/IEC 27001:2022 y diagnóstico GAP. ¿Cómo puedo ayudarte?',
+        hello: 'Hola 👋 Soy HexaBot, el asistente virtual de HexaSec. Puedo orientarte sobre auditorías de ciberseguridad, análisis de vulnerabilidades, auditoría interna ISO/IEC 27001, ISO/IEC 42001 e ISO 9001, y el diagnóstico GAP. ¿Cómo puedo ayudarte?',
         placeholder: 'Escribe tu mensaje…',
         typing: 'HexaBot está escribiendo…',
         online: 'En línea',
