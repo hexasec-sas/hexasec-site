@@ -455,3 +455,53 @@ body.v2{margin:0;font:400 17px/1.6 var(--body);color:var(--ink-2);background:#ff
 #gapModal .small{font-size:14px}#gapModal .muted{color:var(--muted-2)}
 #gapModal .gapCard{background:#fff;border:1px solid #e4e7ec;border-radius:18px;padding:1.5rem}
 @media(min-width:861px){.modal__body:has(> .gapPreview[hidden]){grid-template-columns:1fr}.modal__body:has(> .gapPreview[hidden]) .gapGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ===== HexaBot · diseño v2 ===== */
+body.v2 #hexabot-toggle{padding:10px 18px 10px 10px;gap:10px;border:1px solid rgba(33,212,232,.38);background:linear-gradient(135deg,#0a192d,#102a49 70%,#13406e);font:700 15px/1 var(--body);letter-spacing:0;box-shadow:0 18px 40px rgba(10,25,45,.30)}
+body.v2 #hexabot-toggle::after{content:"";position:absolute;left:8px;top:50%;width:40px;height:40px;margin-top:-20px;border-radius:50%;border:2px solid rgba(33,212,232,.55);animation:hxb-ring 2.6s ease-out infinite;pointer-events:none}
+body.v2 #hexabot-toggle{position:relative}
+body.v2 .hexabot-toggle__avatar,body.v2 .hexabot-core--toggle{width:40px;height:40px;flex-basis:40px}
+@keyframes hxb-ring{0%{transform:scale(.85);opacity:.9}80%,100%{transform:scale(1.45);opacity:0}}
+body.v2 #hexabot-toggle[aria-expanded="true"]::after{display:none}
+body.v2 #hexabot-panel{grid-template-rows:auto auto 1fr auto auto auto;bottom:76px;width:min(410px,calc(100vw - 24px));border:1px solid rgba(10,25,45,.08);border-radius:28px;background:#fff;box-shadow:0 40px 90px rgba(10,25,45,.30),0 0 0 1px rgba(255,255,255,.6) inset}
+body.v2 #hexabot-header{position:relative;min-height:88px;padding:16px 16px 18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='64' viewBox='0 0 44 50'%3E%3Cpath d='M22 1 43 13v24L22 49 1 37V13z' fill='none' stroke='%2321D4E8' stroke-opacity='.13' stroke-width='.8'/%3E%3C/svg%3E") right -10px top -12px/56px 64px,radial-gradient(260px 160px at 90% 0,rgba(33,212,232,.28),transparent 70%),linear-gradient(135deg,#0a192d,#102a49);border-bottom:0}
+body.v2 #hexabot-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#21d4e8,#1366b8,transparent)}
+body.v2 .hexabot-header__mark,body.v2 .hexabot-core--header{width:52px!important;height:52px!important;flex-basis:52px!important}
+body.v2 .hexabot-header__identity strong{font:700 18px/1.1 var(--display);letter-spacing:-.01em}
+body.v2 .hexabot-header__identity p{font-size:12px;color:#9fe7f1}
+body.v2 #hexabot-close,body.v2 #hexabot-clear{width:38px;height:38px;border-radius:12px;border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.08)}
+body.v2 .hexabot-presence{padding:9px 16px;border-bottom:1px solid #eef2f7;background:#f6fbfd;color:#0a6b7a;font-weight:600;font-size:12px}
+body.v2 .hexabot-presence__dot{background:#21b8d0;box-shadow:0 0 0 4px rgba(33,184,208,.16)}
+body.v2 .hexabot-messages{padding:20px 16px 8px;background:radial-gradient(rgba(10,25,45,.05) 1px,transparent 1.3px) 0 0/18px 18px,#f8fafc}
+body.v2 .hexabot-bubble{max-width:84%;padding:12px 14px;border:1px solid #e4ebf3;border-radius:18px 18px 18px 6px;color:#1d2939;font-size:14px;line-height:1.55;box-shadow:0 8px 22px rgba(10,25,45,.06)}
+body.v2 .hexabot-message--user .hexabot-bubble{border-color:transparent;border-radius:18px 18px 6px 18px;background:linear-gradient(135deg,#1366b8,#0d4f94);box-shadow:0 10px 24px rgba(19,102,184,.24)}
+body.v2 .hexabot-bubble a{color:#1366b8;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+body.v2 .hexabot-message--user .hexabot-bubble a{color:#fff}
+body.v2 .hexabot-avatar--user{border-radius:50%;background:#e7eef7;color:#0a192d}
+body.v2 .hexabot-chips{display:flex;flex-wrap:wrap;gap:8px;padding:4px 16px 12px;background:#f8fafc}
+body.v2 .hexabot-chips[hidden]{display:none}
+body.v2 .hexabot-chips button{min-height:36px;padding:8px 13px;border:1px solid #cfe3f3;border-radius:999px;background:#fff;color:#0a4c8c;font:600 13px/1.2 var(--body);cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+body.v2 .hexabot-chips button:hover{background:#eaf7fb;border-color:#21b8d0;transform:translateY(-1px)}
+body.v2 .hexabot-chips button:focus-visible{outline:3px solid rgba(33,212,232,.5);outline-offset:2px}
+body.v2 .hexabot-form{gap:10px;padding:12px 14px 10px;border-top:1px solid #eef2f7}
+body.v2 .hexabot-form textarea{min-height:46px;border-radius:23px;padding:12px 16px;border-color:#d5dee9;background:#f8fafc;font-size:16px}
+body.v2 .hexabot-form textarea:focus{border-color:#21b8d0;box-shadow:0 0 0 4px rgba(33,212,232,.16)}
+body.v2 .hexabot-form button{width:46px;height:52px;flex-basis:46px;border-radius:0;background:linear-gradient(160deg,#21d4e8,#1366b8);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);box-shadow:none}
+body.v2 .hexabot-form button span{font-size:0}
+body.v2 .hexabot-form button span::before{content:"";display:block;width:18px;height:18px;background:#fff;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat}
+body.v2 .hexabot-disclaimer{padding:0 16px 12px;font-size:11px;color:#8792a2}
+@media(max-width:640px){
+body.v2 #hexabot-widget{left:auto;right:14px;bottom:14px}
+body.v2 #hexabot-toggle{width:auto;padding:8px;border-radius:50%}
+body.v2 #hexabot-toggle>span:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body.v2 #hexabot-toggle::after{left:6px}
+body.v2 #hexabot-panel{left:8px;right:8px;bottom:8px;width:auto;height:min(86dvh,720px);border-radius:24px}
+}
+@media(prefers-reduced-motion:reduce){body.v2 #hexabot-toggle::after{animation:none;display:none}}
+body.v2 .hexabot-header__identity{flex:1 1 auto;min-width:0}
+body.v2 .hexabot-header__identity>div{min-width:0}
+body.v2 .hexabot-header__identity p{max-width:none}
+body.v2 .hexabot-header__actions{flex:none}
+body.v2 .hexabot-form textarea{flex:1 1 auto;width:auto;min-width:0}
+body.v2 .hexabot-form button{flex:none}
+body.v2 #hexabot-panel{grid-template-columns:minmax(0,1fr)}
+body.v2 #hexabot-panel>*{min-width:0}
